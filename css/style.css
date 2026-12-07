@@ -1617,7 +1617,7 @@ section { padding: 88px 0; }
 
 /* Blog: Info-Boxen, Quellen */
 .article-body h3 { font-size: 19px; margin: 26px 0 8px; color: var(--navy-deep); }
-.article-body a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
+.article-body a:not(.btn) { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
 .article-box { margin: 32px 0; padding: 22px 26px; border-radius: var(--radius-md); background: var(--mist); border-left: 4px solid var(--navy); }
 .article-box h3 { margin: 0 0 10px; font-size: 18px; }
 .article-box ul { margin: 0; }
