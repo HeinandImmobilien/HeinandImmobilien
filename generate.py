@@ -2533,7 +2533,7 @@ def build_blog_index():
     cards = ""
     for a in ARTICLES:
         cat_names = " · ".join(BLOG_CAT_LABEL[c] for c in a.get("cats", []))
-        cards += f'''<a href="{a['slug']}.html" class="blog-card" data-cats="{' '.join(a.get('cats', []))}">
+        cards += f'''<a href="{prefix}blog/{a['slug']}.html" class="blog-card" data-cats="{' '.join(a.get('cats', []))}">
   <span class="tag"><img src="{prefix}assets/blog/{a['slug']}.png" alt="{a['title']}" loading="lazy"></span>
   <div>
     <span class="meta">{a['tag']} <span>· {a['date']} · {a['read']} Lesezeit</span></span>
