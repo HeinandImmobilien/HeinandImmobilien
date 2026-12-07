@@ -114,7 +114,7 @@
         '</button>' +
       '</form>' +
       '<p class="heini-note">Heini ist eine KI und kann sich irren. Bitte keine sensiblen Daten eingeben. ' +
-        'Bei akuter Gefahr: Notruf 112. <a href="' + root + 'datenschutz.html#heini">Datenschutz</a></p>' +
+        'Bei akuter Gefahr: Notruf 112. <a href="' + root + 'datenschutz#heini">Datenschutz</a></p>' +
     '</section>';
   document.body.appendChild(wrap);
 

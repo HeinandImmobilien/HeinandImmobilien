@@ -397,7 +397,7 @@ function initLocationSearch() {
     const showResult = (loc) => {
       resultBox.classList.remove('ok', 'no', 'unknown');
       if (!loc) {
-        resultBox.innerHTML = '<strong>Ort nicht gefunden.</strong>Wir konnten diesen Ort nicht eindeutig finden — <a href="kontakt.html">kontaktieren Sie uns</a>, wir sagen Ihnen gerne, ob wir dort tätig sind.';
+        resultBox.innerHTML = '<strong>Ort nicht gefunden.</strong>Wir konnten diesen Ort nicht eindeutig finden — <a href="/kontakt">kontaktieren Sie uns</a>, wir sagen Ihnen gerne, ob wir dort tätig sind.';
         resultBox.classList.add('unknown', 'visible');
         return;
       }
@@ -409,7 +409,7 @@ function initLocationSearch() {
         resultBox.innerHTML = `<strong>&#10003; Ja, wir sind in ${loc.name} tätig.</strong>Ca. ${loc.distance} km${zusatz} von unserem Sitz in Mainz entfernt — innerhalb unseres Einsatzgebiets.`;
         resultBox.classList.add('ok', 'visible');
       } else {
-        resultBox.innerHTML = `<strong>${loc.name} liegt außerhalb unseres Kerngebiets.</strong>Ca. ${loc.distance} km${zusatz} von Mainz entfernt. Stellen Sie trotzdem gerne eine Anfrage: Wir schauen uns jedes Objekt individuell an und sagen Ihnen offen, ob und wie wir Sie betreuen können. <a href="kontakt.html">Jetzt unverbindlich anfragen</a>`;
+        resultBox.innerHTML = `<strong>${loc.name} liegt außerhalb unseres Kerngebiets.</strong>Ca. ${loc.distance} km${zusatz} von Mainz entfernt. Stellen Sie trotzdem gerne eine Anfrage: Wir schauen uns jedes Objekt individuell an und sagen Ihnen offen, ob und wie wir Sie betreuen können. <a href="/kontakt">Jetzt unverbindlich anfragen</a>`;
         resultBox.classList.add('unknown', 'visible');
       }
     };
