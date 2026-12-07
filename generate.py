@@ -1967,6 +1967,72 @@ print("legal done")
 # ==========================================================================
 
 ARTICLES = [
+    dict(slug="heizkostenverteiler-fernablesbar-2026", tag="Energie & Gebäude", date="7. Dezember 2026", read="4 Min.",
+         title="Fernablesbare Heizkostenverteiler: Was Vermieter und WEGs bis 31.12.2026 erledigen müssen",
+         seo_title="Fernablesbare Heizkostenverteiler: Frist 31.12.",
+         teaser="Bis 31.12.2026 müssen Heizkostenverteiler und Wärmezähler fernablesbar sein. Was Vermieter und WEGs in Mainz jetzt tun sollten, um 3 % Kürzung zu vermeiden.",
+         related_service=("WEG-Verwaltung", "leistungen/weg-verwaltung.html", "Wir behalten Fristen wie die Heizkostenverordnung für Ihre Gemeinschaft im Blick und setzen sie rechtzeitig um."),
+         faq=[
+            ("Müssen Heizkostenverteiler bis Ende 2026 ausgetauscht werden?",
+             "Nicht zwingend ausgetauscht, aber fernablesbar gemacht: Nicht fernablesbare Heizkostenverteiler, Wärme- und Warmwasserzähler müssen bis 31.12.2026 nachgerüstet oder ersetzt werden (§ 5 Abs. 3 HeizkostenV). Ausnahmen gelten bei technischer Unmöglichkeit oder unangemessenem Aufwand."),
+            ("Dürfen Mieter die Heizkosten kürzen, wenn die Zähler nicht fernablesbar sind?",
+             "Ja. Hat der Vermieter keine fernablesbare Ausstattung installiert, obwohl er dazu verpflichtet ist, darf der Mieter seinen Anteil an den Heiz- und Warmwasserkosten um 3 Prozent kürzen (§ 12 Abs. 1 HeizkostenV). Dasselbe gilt, wenn die vorgeschriebenen Verbrauchsinformationen fehlen."),
+            ("Was bedeutet fernablesbar bei Heizkostenverteilern?",
+             "Die Werte können ausgelesen werden, ohne dass jemand die Wohnung betreten muss, meist per Funk. Auch Walk-by- oder Drive-by-Systeme, bei denen der Ableser vor dem Haus steht, erfüllen die Vorgabe."),
+         ],
+         html='''
+<p>Zum 31. Dezember 2026 endet eine Übergangsfrist der Heizkostenverordnung: Alle Heizkostenverteiler sowie Wärme- und Warmwasserzähler in Gebäuden mit zentraler Heizung oder Warmwasserversorgung müssen dann fernablesbar sein. Betroffen sind Vermieter von Mehrfamilienhäusern und Wohnungseigentümergemeinschaften. Wer die Frist verpasst, muss ab 2027 mit Kürzungen in der Heizkostenabrechnung rechnen.</p>
+
+<h2>Was die Heizkostenverordnung verlangt</h2>
+<p>Seit der Novelle von Dezember 2021 dürfen nur noch fernablesbare Erfassungsgeräte neu eingebaut werden. „Fernablesbar“ heißt: Die Werte lassen sich auslesen, ohne dass jemand die Wohnung betritt, meist per Funk. Auch Walk-by- oder Drive-by-Systeme reichen aus. Geräte, die nach dem 1. Dezember 2022 eingebaut werden, müssen zusätzlich an ein Smart-Meter-Gateway anbindbar und mit Systemen anderer Hersteller kompatibel sein.</p>
+<p>Für ältere Geräte gilt die Übergangsfrist, die jetzt abläuft: Nicht fernablesbare Heizkostenverteiler (etwa die klassischen Röhrchen mit Verdunstungsflüssigkeit) sowie Wärme- und Warmwasserzähler ohne Funkmodul müssen bis 31.12.2026 nachgerüstet oder ersetzt werden (§ 5 Abs. 3 HeizkostenV). Eine Ausnahme gibt es nur, wenn das im Einzelfall technisch nicht möglich ist oder einen unangemessenen Aufwand bzw. eine unbillige Härte bedeuten würde. Nicht erfasst sind z. B. Kaltwasserzähler und Wohnungen mit eigener Gasetagenheizung.</p>
+
+<h2>Was droht, wenn die Frist verpasst wird?</h2>
+<p>Hat der Vermieter keine fernablesbare Ausstattung installiert, obwohl er dazu verpflichtet ist, darf der Mieter seinen Anteil an den Heiz- und Warmwasserkosten um 3 Prozent kürzen (§ 12 Abs. 1 HeizkostenV). Dasselbe Kürzungsrecht gilt, wenn die vorgeschriebenen Verbrauchsinformationen fehlen: Sobald fernablesbare Geräte verbaut sind, müssen Mieter seit 2022 monatlich über ihren Verbrauch informiert werden (§ 6a HeizkostenV).</p>
+<p>Für Wohnungseigentümer ist ein Detail wichtig: Das Kürzungsrecht gilt zwischen Mieter und Vermieter, nicht zwischen einem Eigentümer und der Gemeinschaft. Über die Geräte entscheidet aber in der Regel die WEG. Vermietende Eigentümer tragen also das Risiko, sind bei der Umsetzung aber auf ihre Gemeinschaft angewiesen.</p>
+<p>Wie viel noch zu tun ist, zeigt eine Umfrage des Verwalterverbands VDIV: Anfang 2025 waren erst 58 Prozent der Wohnungseigentümergemeinschaften und 61 Prozent der Mietobjekte vollständig umgerüstet. Messdienstleister sind zum Jahresende entsprechend ausgelastet.</p>
+
+<h2>Was Sie jetzt konkret tun sollten</h2>
+<p><strong>Vermieter</strong> sollten beim Messdienst schriftlich bestätigen lassen, dass alle Geräte fernablesbar sind, und offene Termine zur Nachrüstung jetzt festmachen. Sollen Geräte gemietet statt gekauft werden, müssen die Mieter vorher unter Angabe der Kosten informiert werden; widerspricht die Mehrheit innerhalb eines Monats, ist die Anmietung unzulässig (§ 4 Abs. 2 HeizkostenV).</p>
+<p><strong>Wohnungseigentümer</strong> sollten bei ihrer Verwaltung nachfragen, ob die Umrüstung beauftragt ist. Fehlt ein Beschluss, sollte die Verwaltung zügig handeln, im Zweifel mit einem Umlaufbeschluss oder einer außerordentlichen Versammlung.</p>
+
+<div class="article-box">
+  <h3>Das Wichtigste in Kürze</h3>
+  <ul>
+    <li>Frist: Bis 31.12.2026 müssen alle Heizkostenverteiler, Wärme- und Warmwasserzähler fernablesbar sein.</li>
+    <li>Ab 2027 dürfen Mieter bei fehlender Fernablesbarkeit ihren Heizkostenanteil um 3 % kürzen.</li>
+    <li>Fernablesbare Geräte bedeuten zugleich: monatliche Verbrauchsinformation an die Mieter.</li>
+    <li>In der WEG entscheidet die Gemeinschaft, das Risiko trägt der vermietende Eigentümer.</li>
+  </ul>
+</div>
+
+<div class="article-box article-box-gold">
+  <h3>Unser Praxistipp</h3>
+  <p>Lassen Sie sich vom Messdienstleister eine Geräteliste je Wohnung mit dem Vermerk „fernablesbar ja/nein“ geben, und gleichen Sie sie mit der letzten Heizkostenabrechnung ab. So sehen Sie in fünf Minuten, ob Handlungsbedarf besteht. Prüfen Sie dabei auch, ob die monatlichen Verbrauchsinformationen tatsächlich bei Ihren Mietern ankommen, etwa über ein Portal oder per E-Mail.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Müssen Heizkostenverteiler bis Ende 2026 ausgetauscht werden?</h3>
+<p>Nicht zwingend ausgetauscht, aber fernablesbar gemacht: Nicht fernablesbare Geräte müssen bis 31.12.2026 nachgerüstet oder ersetzt werden. Ausnahmen gelten bei technischer Unmöglichkeit oder unangemessenem Aufwand.</p>
+<h3>Dürfen Mieter die Heizkosten kürzen, wenn die Zähler nicht fernablesbar sind?</h3>
+<p>Ja, um 3 Prozent ihres Anteils an den Heiz- und Warmwasserkosten. Dasselbe gilt, wenn die vorgeschriebenen Verbrauchsinformationen fehlen.</p>
+<h3>Was bedeutet fernablesbar?</h3>
+<p>Die Werte können ausgelesen werden, ohne dass jemand die Wohnung betritt. Auch Walk-by- oder Drive-by-Systeme genügen.</p>
+
+<p>Sie suchen eine Verwaltung für Ihre WEG oder Ihr Mehrfamilienhaus in Mainz und Umgebung, die solche Fristen frühzeitig umsetzt? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> und zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a>, oder lesen Sie, welche <a href="nebenkostenabrechnung-fehler.html">Fehler in der Nebenkostenabrechnung</a> Vermieter am häufigsten machen.</p>
+
+<div class="article-sources">
+  <h3>Quellen</h3>
+  <ul>
+    <li><a href="https://www.gesetze-im-internet.de/heizkostenv/__5.html" target="_blank" rel="noopener">§ 5 Heizkostenverordnung (Ausstattung, Fernablesbarkeit, Frist)</a>, gesetze-im-internet.de, abgerufen 7.12.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/heizkostenv/__12.html" target="_blank" rel="noopener">§ 12 Heizkostenverordnung (Kürzungsrecht)</a>, abgerufen 7.12.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/heizkostenv/__6a.html" target="_blank" rel="noopener">§ 6a Heizkostenverordnung (Verbrauchsinformationen)</a>, abgerufen 7.12.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/heizkostenv/__4.html" target="_blank" rel="noopener">§ 4 Heizkostenverordnung (Anmietung der Ausstattung)</a>, abgerufen 7.12.2026</li>
+    <li><a href="https://vdiv.de/presse/details/frist-laeuft-ab-umruestung-auf-fernauslesbare-messgeraete-in-wohngebaeuden-bis-jahresende-2026-verpflichtend" target="_blank" rel="noopener">VDIV Deutschland: Frist läuft ab – Umrüstung auf fernauslesbare Messgeräte</a>, abgerufen 7.12.2026</li>
+  </ul>
+  <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 7. Dezember 2026.</p>
+</div>
+'''),
     dict(slug="weg-verwaltung-wechseln", tag="WEG", date="15. Juni 2026", read="6 Min.",
          title="WEG-Verwaltung wechseln: So gelingt der Verwalterwechsel Schritt für Schritt",
          seo_title="WEG-Verwaltung wechseln: So geht's",
@@ -2218,7 +2284,7 @@ def build_article(a):
         f"{a.get('seo_title', a['title'])} | HEINAND Immobilien",
         a['teaser'],
         prefix, "blog", body, relpath=f"blog/{a['slug']}.html",
-        extra_css=article_jsonld(a["title"], a["teaser"], date_iso, article_url, article_image),
+        extra_css=article_jsonld(a["title"], a["teaser"], date_iso, article_url, article_image) + ("\n" + faq_jsonld(a["faq"]) if a.get("faq") else ""),
         og_image=article_image, og_type="article", published_time=date_iso
     ))
 
