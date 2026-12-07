@@ -1494,3 +1494,123 @@ section { padding: 88px 0; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
   .locations-tier1 { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   „Frag den Heini“ – Chat-Assistent
+   ========================================================================== */
+.heini { position: fixed; right: 20px; bottom: 20px; z-index: 250; font-family: var(--font-body); }
+.heini-launcher {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 18px 8px 8px; border: none; cursor: pointer;
+  background: var(--navy); color: var(--white);
+  border-radius: var(--radius-full);
+  box-shadow: 0 10px 28px rgba(15, 48, 99, 0.32);
+  font: 700 14px/1 var(--font-body); letter-spacing: 0.01em;
+  transition: transform .2s ease, background .2s ease;
+}
+.heini-launcher:hover { background: var(--navy-soft); transform: translateY(-2px); }
+.heini-launcher:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; }
+.heini-avatar {
+  width: 38px; height: 38px; border-radius: 50%; flex: none;
+  background: var(--gold); display: inline-flex; align-items: center; justify-content: center;
+}
+.heini-avatar img { width: 22px; height: 22px; display: block; }
+.heini.is-open .heini-launcher { display: none; }
+
+.heini-teaser {
+  position: absolute; right: 0; bottom: 66px; width: 250px;
+  background: var(--white); color: var(--ink); cursor: pointer;
+  border-radius: var(--radius-md); padding: 14px 34px 14px 16px;
+  box-shadow: 0 12px 32px rgba(15, 48, 99, 0.18); border: 1px solid var(--mist);
+  font-size: 13px; line-height: 1.45; animation: heiniPop .35s ease;
+}
+.heini-teaser strong { display: block; color: var(--navy-deep); font-size: 14px; margin-bottom: 4px; }
+.heini-teaser::after {
+  content: ""; position: absolute; right: 34px; bottom: -7px; width: 14px; height: 14px;
+  background: var(--white); transform: rotate(45deg);
+  border-right: 1px solid var(--mist); border-bottom: 1px solid var(--mist);
+}
+.heini-teaser-close {
+  position: absolute; top: 6px; right: 8px; border: none; background: none;
+  font-size: 18px; line-height: 1; color: #8a92a3; cursor: pointer;
+}
+
+.heini-panel {
+  padding: 0; margin: 0;
+  width: 380px; max-width: calc(100vw - 24px);
+  height: 580px; max-height: calc(100vh - 40px);
+  display: flex; flex-direction: column;
+  background: var(--white); border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: 0 24px 60px rgba(15, 48, 99, 0.28); border: 1px solid var(--mist);
+  animation: heiniPop .25s ease;
+}
+.heini-panel[hidden] { display: none; }
+.heini-head {
+  display: flex; align-items: center; gap: 12px; padding: 14px 14px 14px 16px;
+  background: var(--navy-deep); color: var(--white);
+}
+.heini-title { flex: 1; min-width: 0; }
+.heini-title strong { display: block; font-size: 16px; }
+.heini-title span { display: block; font-size: 12px; color: rgba(255,255,255,0.72); }
+.heini-close, .heini-reset {
+  border: none; background: rgba(255,255,255,0.08); color: var(--white); cursor: pointer;
+  width: 32px; height: 32px; border-radius: 50%; font-size: 22px; line-height: 1;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.heini-close:hover, .heini-reset:hover { background: rgba(255,255,255,0.18); }
+
+.heini-log { flex: 1; overflow-y: auto; padding: 16px; background: var(--cream); display: flex; flex-direction: column; gap: 10px; }
+.heini-msg { max-width: 86%; padding: 10px 14px; border-radius: 16px; font-size: 14px; line-height: 1.5; word-wrap: break-word; }
+.heini-msg p { margin: 0 0 6px; } .heini-msg p:last-child { margin-bottom: 0; }
+.heini-msg ul { margin: 4px 0 6px; padding-left: 18px; list-style: disc; } .heini-msg li { margin: 2px 0; }
+.heini-msg-assistant { align-self: flex-start; background: var(--white); color: var(--ink); border-bottom-left-radius: 4px; box-shadow: var(--shadow-card); }
+.heini-msg-assistant a { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.heini-msg-user { align-self: flex-end; background: var(--navy); color: var(--white); border-bottom-right-radius: 4px; }
+.heini-msg-user p { white-space: pre-wrap; }
+
+.heini-typing { display: inline-flex; gap: 4px; padding: 4px 0; }
+.heini-typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); animation: heiniDot 1.2s infinite ease-in-out; }
+.heini-typing i:nth-child(2) { animation-delay: .15s; } .heini-typing i:nth-child(3) { animation-delay: .3s; }
+
+.heini-quick { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 16px 0; background: var(--cream); }
+.heini-quick[hidden] { display: none; }
+.heini-quick button {
+  border: 1px solid var(--gold-light); background: var(--white); color: var(--navy-deep);
+  border-radius: var(--radius-full); padding: 7px 12px; font: 600 12.5px/1.2 var(--font-body); cursor: pointer;
+}
+.heini-quick button:hover { background: var(--gold-pale); }
+
+.heini-form { display: flex; align-items: flex-end; gap: 8px; padding: 12px 12px 8px; background: var(--cream); }
+.heini-form textarea {
+  flex: 1; resize: none; border: 1px solid #d5dbe5; border-radius: 14px; padding: 10px 12px;
+  font: 400 14px/1.4 var(--font-body); color: var(--ink); background: var(--white); max-height: 120px;
+}
+.heini-form textarea:focus { outline: none; border-color: var(--navy); box-shadow: 0 0 0 3px rgba(15,48,99,0.12); }
+.heini-send {
+  flex: none; width: 42px; height: 42px; border-radius: 50%; border: none; cursor: pointer;
+  background: var(--gold); color: var(--white); display: inline-flex; align-items: center; justify-content: center;
+}
+.heini-send:hover { background: #8a6c33; }
+.heini-note { margin: 0; padding: 0 14px 12px; background: var(--cream); font-size: 11px; line-height: 1.4; color: #8a92a3; }
+.heini-note a { color: #5b6472; text-decoration: underline; }
+
+.heini-inline-cta {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  margin-top: 22px; padding: 14px 18px; border-radius: var(--radius-md);
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+}
+.heini-inline-cta p { margin: 0; flex: 1; min-width: 220px; font-size: 14px; color: rgba(255,255,255,0.85); }
+
+@keyframes heiniPop { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes heiniDot { 0%, 80%, 100% { opacity: .3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .heini-panel, .heini-teaser, .heini-typing i { animation: none; } }
+
+@media (max-width: 560px) {
+  .heini { right: 12px; bottom: 12px; }
+  .heini-launcher { padding: 6px 14px 6px 6px; font-size: 13px; }
+  .heini-launcher .heini-avatar { width: 34px; height: 34px; }
+  .heini.is-open { left: 0; right: 0; bottom: 0; }
+  .heini-panel { width: 100%; max-width: 100%; height: 88vh; max-height: 88vh; border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+}
+@media print { .heini { display: none; } }
+.cookie-banner.open ~ .heini { display: none; }
