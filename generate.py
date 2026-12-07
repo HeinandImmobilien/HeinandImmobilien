@@ -1968,6 +1968,7 @@ print("legal done")
 
 ARTICLES = [
     dict(slug="heizkostenverteiler-fernablesbar-2026", tag="Energie & Gebäude", date="7. Dezember 2026", read="4 Min.",
+         cats=["mietverwaltung", "weg"],
          title="Fernablesbare Heizkostenverteiler: Was Vermieter und WEGs bis 31.12.2026 erledigen müssen",
          seo_title="Fernablesbare Heizkostenverteiler: Frist 31.12.",
          teaser="Bis 31.12.2026 müssen Heizkostenverteiler und Wärmezähler fernablesbar sein. Was Vermieter und WEGs in Mainz jetzt tun sollten, um 3 % Kürzung zu vermeiden.",
@@ -2033,7 +2034,322 @@ ARTICLES = [
   <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 7. Dezember 2026.</p>
 </div>
 '''),
+    dict(slug="balkonkraftwerk-mieter-bgh-urteil", tag="Mietrecht", date="30. November 2026", read="4 Min.",
+         cats=["mietverwaltung", "weg"],
+         title="Balkonkraftwerk: BGH stärkt Mieter – was Vermieter und WEGs jetzt wissen müssen",
+         seo_title="Balkonkraftwerk Mieter: BGH-Urteil 2026",
+         teaser="Der BGH hat am 25.11.2026 entschieden: Optik allein reicht nicht, um ein Balkonkraftwerk zu verbieten. Was das für Vermieter und Eigentümergemeinschaften in Mainz bedeutet.",
+         related_service=("Mietverwaltung", "leistungen/mietverwaltung.html", "Wir prüfen Anträge Ihrer Mieter, holen nötige Beschlüsse der WEG ein und dokumentieren die Auflagen sauber."),
+         faq=[
+            ("Darf der Vermieter ein Balkonkraftwerk verbieten?",
+             "Nur in Ausnahmefällen. Mieter haben nach § 554 BGB einen Anspruch auf Erlaubnis für ein Steckersolargerät, es sei denn, die Anbringung ist dem Vermieter im Einzelfall unzumutbar. Eine rein optische Veränderung genügt dafür nach dem BGH-Urteil vom 25.11.2026 nicht."),
+            ("Muss der Mieter ein ohne Erlaubnis montiertes Balkonkraftwerk entfernen?",
+             "Nicht unbedingt. Hätte der Mieter einen Anspruch auf die Erlaubnis gehabt, kann der Vermieter die Beseitigung nach Treu und Glauben in der Regel nicht verlangen (BGH, VIII ZR 248/25)."),
+            ("Was gilt in einer Eigentümergemeinschaft?",
+             "Wohnungseigentümer können von der Gemeinschaft verlangen, dass ihnen ein Steckersolargerät gestattet wird (§ 20 Abs. 2 WEG). Über das Wie, etwa Art und Ort der Montage, entscheidet die Gemeinschaft per Beschluss."),
+         ],
+         html='''
+<p>Am 25. November 2026 hat der Bundesgerichtshof ein Grundsatzurteil zu Balkonkraftwerken in Mietwohnungen gesprochen (VIII ZR 248/25). Die Kernaussage: Ein Vermieter kann ein Steckersolargerät nicht allein deshalb ablehnen, weil es die Optik des Hauses verändert. Das betrifft private Vermieter ebenso wie Eigentümer vermieteter Wohnungen in einer WEG.</p>
+
+<h2>Worum ging es?</h2>
+<p>Eine Wohnungsgenossenschaft hatte einem Mieter ein Balkonkraftwerk erlaubt, allerdings nur unterhalb der Brüstung und ohne optische Beeinträchtigung. Der Mieter montierte die Module trotzdem außen am Balkon. Die Genossenschaft verlangte den Rückbau und unterlag in Landgericht und BGH.</p>
+<p>Der BGH stellt klar: Die Anlage war zwar ohne wirksame Erlaubnis angebracht. Der Mieter hatte aber nach § 554 BGB einen Anspruch darauf, sie anbringen zu dürfen. Wer etwas verlangt, das er sofort wieder gestatten müsste, handelt treuwidrig. Ob die Anbringung dem Vermieter unzumutbar ist, entscheidet eine Abwägung im Einzelfall. Die Befürchtung eines „Flickenteppichs“ an der Fassade oder eine nur abstrakte Blendgefahr reichen dafür nicht. Auch ein Beschluss der Genossenschaftsgremien, der Außenmontage generell verbietet, half der Vermieterin nicht.</p>
+
+<h2>Was bedeutet das für Sie als Vermieter?</h2>
+<p>Pauschale Verbote, etwa im Mietvertrag oder in einer Hausordnung, sind nicht mehr haltbar: Vereinbarungen zum Nachteil des Mieters sind nach § 554 Abs. 2 BGB unwirksam. Sie dürfen aber Bedingungen stellen, die sachlich begründet sind, zum Beispiel eine fachgerechte, sturmsichere Befestigung, den Nachweis einer Haftpflichtversicherung oder die Anmeldung im Marktstammdatenregister. Wenn Sie ablehnen wollen, brauchen Sie konkrete Gründe, etwa eine nachweisbare Gefährdung oder eine echte Beeinträchtigung Dritter, und Sie müssen diese im Streitfall belegen.</p>
+
+<h2>Und in der Eigentümergemeinschaft?</h2>
+<p>Hier gibt es eine zweite Ebene: Seit Oktober 2024 gehören Steckersolargeräte zu den privilegierten baulichen Veränderungen. Jeder Wohnungseigentümer kann von der Gemeinschaft verlangen, dass ihm die Anbringung gestattet wird (§ 20 Abs. 2 WEG). Die Gemeinschaft entscheidet aber über die Art der Durchführung, etwa über Farbe, Montageort oder Befestigung. Für vermietende Eigentümer heißt das: Bevor Sie Ihrem Mieter zusagen, sollte die Gestattung der WEG vorliegen, sonst geraten Sie zwischen Mieter und Gemeinschaft.</p>
+
+<div class="article-box">
+  <h3>Das Wichtigste in Kürze</h3>
+  <ul>
+    <li>BGH, 25.11.2026 (VIII ZR 248/25): Optische Gründe allein reichen nicht, um ein Balkonkraftwerk zu verbieten.</li>
+    <li>Mieter haben nach § 554 BGB grundsätzlich einen Anspruch auf Erlaubnis.</li>
+    <li>Ein Rückbau kann treuwidrig sein, wenn der Anspruch auf Erlaubnis bestanden hätte.</li>
+    <li>In der WEG: Anspruch auf Gestattung (§ 20 Abs. 2 WEG), die Gemeinschaft regelt das Wie.</li>
+  </ul>
+</div>
+
+<div class="article-box article-box-gold">
+  <h3>Unser Praxistipp</h3>
+  <p>Legen Sie für Ihr Haus oder Ihre WEG eine einheitliche Regel fest: bevorzugter Montageort, zulässige Befestigung, Farbe der Module, Versicherungsnachweis. In der WEG am besten als Beschluss für alle künftigen Anträge. So entscheiden Sie schnell, gleich und nachvollziehbar, statt jeden Antrag einzeln zu verhandeln.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Darf der Vermieter ein Balkonkraftwerk verbieten?</h3>
+<p>Nur in Ausnahmefällen, wenn die Anbringung im Einzelfall unzumutbar ist. Eine rein optische Veränderung genügt nicht.</p>
+<h3>Muss der Mieter ein ohne Erlaubnis montiertes Gerät entfernen?</h3>
+<p>Nicht unbedingt: Hätte er Anspruch auf die Erlaubnis gehabt, ist ein Rückbauverlangen in der Regel treuwidrig.</p>
+<h3>Was gilt in einer Eigentümergemeinschaft?</h3>
+<p>Eigentümer haben Anspruch auf Gestattung, über Art und Ort der Montage beschließt die Gemeinschaft.</p>
+
+<p>Sie suchen eine Verwaltung in Mainz und Umgebung, die Anträge wie diese rechtssicher und zügig bearbeitet? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a> und zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a>.</p>
+
+<div class="article-sources">
+  <h3>Quellen</h3>
+  <ul>
+    <li><a href="https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026226.html" target="_blank" rel="noopener">BGH, Pressemitteilung Nr. 226/2026 zum Urteil vom 25.11.2026, VIII ZR 248/25</a>, abgerufen 30.11.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/bgb/__554.html" target="_blank" rel="noopener">§ 554 BGB (Barrierereduzierung, E-Mobilität, Einbruchschutz, Steckersolargeräte)</a>, abgerufen 30.11.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/woeigg/__20.html" target="_blank" rel="noopener">§ 20 WEG (Bauliche Veränderungen)</a>, abgerufen 30.11.2026</li>
+  </ul>
+  <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 30. November 2026.</p>
+</div>
+'''),
+    dict(slug="mietrecht-reform-indexmiete-2026", tag="Mietrecht", date="26. Oktober 2026", read="5 Min.",
+         cats=["mietverwaltung", "kapitalanleger"],
+         title="Mietrechtsreform 2026: Was der geplante Deckel für Indexmieten für Vermieter bedeutet",
+         seo_title="Mietrechtsreform 2026: Indexmiete & Co.",
+         teaser="Indexmiete, Möblierungszuschlag, Kurzzeitmiete, Schonfrist: Der Bundestag berät die Mietrechtsreform. Was geplant ist, was davon gilt und was Vermieter in Mainz jetzt tun können.",
+         related_service=("Sondereigentumsverwaltung", "leistungen/se-verwaltung.html", "Wir behalten Gesetzesänderungen für Ihre vermietete Wohnung im Blick und passen Verträge und Mieterhöhungen rechtzeitig an."),
+         faq=[
+            ("Wird die Indexmiete abgeschafft?",
+             "Nein. Der Regierungsentwurf sieht vor, dass in Gebieten mit angespanntem Wohnungsmarkt der Teil einer jährlichen Indexsteigerung über 3 Prozent nur noch zur Hälfte an die Miete weitergegeben werden darf. Beschlossen ist das noch nicht (Stand 26.10.2026)."),
+            ("Gilt die Mietrechtsreform schon?",
+             "Nein. Der Gesetzentwurf (BT-Drucksache 21/6807) wurde am 9. Juli 2026 im Bundestag beraten, am 14. Oktober 2026 hörte der Rechtsausschuss Sachverständige an. Zweite und dritte Lesung stehen aus; bis dahin gilt das bisherige Recht."),
+            ("Gilt in Mainz die Mietpreisbremse?",
+             "Ja. Nach der Landesverordnung Rheinland-Pfalz vom 16. September 2025 gehört Mainz zu den Gebieten mit Mietpreisbremse."),
+         ],
+         html='''
+<p>Am 14. Oktober 2026 hat der Rechtsausschuss des Bundestags Sachverständige zur geplanten Mietrechtsreform angehört. Der Gesetzentwurf der Bundesregierung (BT-Drucksache 21/6807) würde vor allem Vermieter mit Indexmietverträgen und möblierten Wohnungen treffen. Wichtig vorab: Beschlossen ist noch nichts. Es gilt weiter das bisherige Recht.</p>
+
+<h2>Was ist geplant?</h2>
+<p><strong>Indexmiete:</strong> Heute folgt eine Indexmiete vollständig dem Verbraucherpreisindex. Künftig soll in Gebieten mit angespanntem Wohnungsmarkt der Anteil einer jährlichen Indexsteigerung, der über 3 Prozent liegt, nur zur Hälfte berücksichtigt werden. Beispiel: Steigt der Index in einem Jahr um 5 Prozent, dürfte die Miete nur um 4 Prozent steigen.</p>
+<p><strong>Möblierungszuschlag:</strong> Im Bereich der Mietpreisbremse soll der Zuschlag für Möbel gesetzlich geregelt werden. Er soll sich am Zeitwert der Einrichtung orientieren und dem Mieter vor Vertragsschluss offengelegt werden müssen. Bei vollmöblierten Wohnungen soll ein Zuschlag von bis zu 10 Prozent der Miete als angemessen gelten.</p>
+<p><strong>Kurzzeitvermietung:</strong> Die Ausnahme vom Mieterschutz für Wohnraum zum „vorübergehenden Gebrauch“ soll grundsätzlich nur noch für bis zu sechs Monate gelten.</p>
+<p><strong>Schonfrist:</strong> Zahlt ein Mieter seine Rückstände vollständig nach, soll künftig – einmal im Mietverhältnis – auch eine ordentliche Kündigung wegen Zahlungsverzugs unwirksam werden, nicht nur die fristlose.</p>
+<p><strong>Modernisierung:</strong> Die Grenze für das vereinfachte Verfahren bei Modernisierungsmieterhöhungen soll von 10.000 auf 20.000 Euro je Wohnung steigen.</p>
+
+<h2>Wie wurde der Entwurf bewertet?</h2>
+<p>Die Anhörung zeigte die erwartete Spaltung: Haus &amp; Grund lehnt den Entwurf ab, weil er vor allem private Kleinvermieter einschränke. Der Deutsche Mieterbund begrüßt ihn grundsätzlich, fordert aber weitergehende Regeln. Wie der Entwurf am Ende aussieht, entscheidet sich in den Ausschussberatungen.</p>
+
+<h2>Was bedeutet das für Vermieter in Mainz?</h2>
+<p>Mainz gehört nach der rheinland-pfälzischen Landesverordnung vom September 2025 zu den Gebieten mit Mietpreisbremse. Ob und wo der Indexdeckel greift, hängt von der späteren Gebietsbestimmung ab. Wer in Mainz eine Indexmiete vereinbart hat oder plant, sollte aber damit rechnen. Für die Rendite einer Kapitalanlage bedeutet das: In Jahren mit hoher Inflation würde ein Teil der Steigerung nicht mehr ankommen. Bei möblierten Wohnungen wird die saubere Dokumentation des Möblierungszuschlags wichtiger.</p>
+
+<div class="article-box">
+  <h3>Das Wichtigste in Kürze</h3>
+  <ul>
+    <li>Status: Regierungsentwurf, Anhörung am 14.10.2026, noch nicht beschlossen.</li>
+    <li>Indexmiete: Steigerung über 3 % pro Jahr soll nur zur Hälfte zählen (angespannte Märkte).</li>
+    <li>Möblierungszuschlag: Offenlegung vor Vertragsschluss, Orientierung am Zeitwert.</li>
+    <li>Kurzzeitmiete max. 6 Monate; Schonfrist auch bei ordentlicher Kündigung (einmalig).</li>
+  </ul>
+</div>
+
+<div class="article-box article-box-gold">
+  <h3>Unser Praxistipp</h3>
+  <p>Ändern Sie bestehende Verträge jetzt nicht überstürzt. Nutzen Sie die Zeit, um Ihre Unterlagen zu ordnen: Liste der Möbel mit Anschaffungsdatum und -preis, Berechnung des Möblierungszuschlags, Übersicht aller Indexmietverträge mit dem Datum der letzten Anpassung. Dann sind Sie startklar, egal wie das Gesetz am Ende aussieht.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Wird die Indexmiete abgeschafft?</h3>
+<p>Nein. Geplant ist eine Dämpfung jährlicher Steigerungen über 3 Prozent in angespannten Märkten.</p>
+<h3>Gilt die Mietrechtsreform schon?</h3>
+<p>Nein. Zweite und dritte Lesung im Bundestag stehen aus; bis dahin gilt das bisherige Recht.</p>
+<h3>Gilt in Mainz die Mietpreisbremse?</h3>
+<p>Ja, nach der Landesverordnung Rheinland-Pfalz vom 16. September 2025.</p>
+
+<p>Sie vermieten in Mainz und möchten, dass jemand Gesetzesänderungen für Sie im Blick behält? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/se-verwaltung.html">Sondereigentumsverwaltung</a> und zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a>.</p>
+
+<div class="article-sources">
+  <h3>Quellen</h3>
+  <ul>
+    <li><a href="https://www.bundestag.de/ausschuesse/recht-verbraucherschutz/sitzungen/1216992-1216992" target="_blank" rel="noopener">Deutscher Bundestag: Anhörung zu Änderungen des Rechts der Wohn- und Geschäftsraummiete, 14.10.2026</a>, abgerufen 26.10.2026</li>
+    <li>Deutscher Bundestag, Drucksache 21/6807 (Gesetzentwurf der Bundesregierung, 01.07.2026)</li>
+    <li><a href="https://umwelt-online.de/recht/bau/laender/rp/mietschv.htm" target="_blank" rel="noopener">Landesverordnung Rheinland-Pfalz über Gebiete mit Mietpreisbegrenzung vom 16.09.2025</a>, abgerufen 26.10.2026</li>
+  </ul>
+  <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 26. Oktober 2026.</p>
+</div>
+'''),
+    dict(slug="immobilie-verkaufen-alte-heizung", tag="Verkauf", date="28. September 2026", read="4 Min.",
+         cats=["verkauf"],
+         title="Immobilie mit Gas- oder Ölheizung verkaufen: Was das neue Heizungsgesetz für Käufer und Verkäufer ändert",
+         seo_title="Haus mit Gasheizung verkaufen: Was gilt?",
+         teaser="Seit 29. Juli 2026 gilt das Gebäudemodernisierungsgesetz. Was Verkäufer und Käufer von Häusern mit Gas- oder Ölheizung jetzt wissen müssen, mit Blick auf Mainz.",
+         related_service=("Immobilienbewertung", "leistungen/immobilienbewertung.html", "Wir ordnen Heizung, Energieausweis und Sanierungsbedarf realistisch in den Wert Ihrer Immobilie ein."),
+         faq=[
+            ("Muss der Käufer die alte Gasheizung austauschen?",
+             "Nein. Die frühere Austauschpflicht für alte Heizkessel ist mit dem Gebäudemodernisierungsgesetz entfallen. Eine funktionierende Heizung darf weiterbetrieben und repariert werden."),
+            ("Welche Pflichten hat der Käufer eines Hauses?",
+             "Bei Ein- und Zweifamilienhäusern muss der neue Eigentümer innerhalb von zwei Jahren nach dem Eigentumsübergang eine ungedämmte oberste Geschossdecke (oder das Dach) und ungedämmte, zugängliche Heizungs- und Warmwasserleitungen in unbeheizten Räumen dämmen (§§ 35, 69 GModG)."),
+            ("Wann muss der Energieausweis vorliegen?",
+             "Der Verkäufer muss ihn spätestens bei der Besichtigung vorlegen und nach Vertragsschluss übergeben. Ab 2027 gelten neue Vorgaben für Inhalt und Form."),
+         ],
+         html='''
+<p>Viele Verkäufer in Mainz und Umgebung haben in den letzten Jahren gezögert: Ist ein Haus mit Gas- oder Ölheizung überhaupt noch gut verkäuflich? Seit dem 29. Juli 2026 gilt das neue Gebäudemodernisierungsgesetz (GModG). Es bringt mehr Klarheit, aber auch neue Kostenfragen, die Käufer heute in ihre Kalkulation einbeziehen.</p>
+
+<h2>Was sich mit dem GModG geändert hat</h2>
+<p>Die Pflicht, beim Heizungstausch mindestens 65 Prozent erneuerbare Energien zu nutzen, ist gestrichen. Auch die Austauschpflicht für Heizkessel, die älter als 30 Jahre sind, ist entfallen. Eine bestehende, funktionierende Gas- oder Ölheizung darf also weiterlaufen und repariert werden. Das ist für Verkäufer eine gute Nachricht: Der Käufer muss nicht sofort in eine neue Heizung investieren.</p>
+<p>Wer allerdings nach dem 29. Juli 2026 eine neue Gas- oder Ölheizung einbaut, fällt unter die sogenannte Bio-Treppe (§ 43 GModG): Ab 2029 müssen mindestens 10 Prozent des Brennstoffs biogen sein, ab 2030 15 Prozent, ab 2035 30 Prozent und ab 2040 60 Prozent. Zusätzlich hat die Bundesregierung ein Gesetz zu einer Grüngasquote angekündigt. Wie stark Gas und Öl dadurch teurer werden, ist noch offen.</p>
+
+<h2>Welche Pflichten übernimmt der Käufer?</h2>
+<p>Beim Kauf eines Ein- oder Zweifamilienhauses bleiben zwei Nachrüstpflichten, für die der neue Eigentümer zwei Jahre ab Eigentumsübergang Zeit hat: die Dämmung einer bisher ungedämmten obersten Geschossdecke oder alternativ des Dachs (§ 35 GModG) und die Dämmung zugänglicher, ungedämmter Heizungs- und Warmwasserleitungen in unbeheizten Räumen (§ 69 GModG). Die Kosten sind meist überschaubar, gehören aber in jede seriöse Kaufpreisverhandlung.</p>
+<p>Für Käufer, die vermieten wollen, ist ein weiterer Punkt wichtig: Für neu eingebaute Gas- und Ölheizungen sollen sich Vermieter und Mieter ab 2028 die CO2-Kosten und Netzentgelte hälftig teilen, ab 2029 auch Mehrkosten für den Bio-Anteil. Das schmälert die Rendite und spricht beim Heizungstausch eher für Alternativen.</p>
+
+<h2>Was heißt das für den Verkaufspreis?</h2>
+<p>Käufer rechnen heute genauer: Alter und Zustand der Heizung, Energieausweis, Dämmstandard und absehbare Investitionen fließen in ihr Angebot ein. Ein Haus mit alter Heizung ist gut verkäuflich, wenn der Verkäufer offen mit den Fakten umgeht. Unklare oder fehlende Unterlagen dagegen führen fast immer zu Preisabschlägen, weil der Käufer ein Risiko einpreist.</p>
+
+<div class="article-box">
+  <h3>Das Wichtigste in Kürze</h3>
+  <ul>
+    <li>Seit 29.07.2026: keine 65-%-Pflicht, keine Austauschpflicht für alte Kessel.</li>
+    <li>Neue Gas-/Ölheizungen: Bio-Treppe ab 2029 (10 %) bis 2040 (60 %).</li>
+    <li>Käufer von Ein-/Zweifamilienhäusern: oberste Geschossdecke und Rohre binnen 2 Jahren dämmen.</li>
+    <li>Energieausweis spätestens bei der Besichtigung vorlegen.</li>
+  </ul>
+</div>
+
+<div class="article-box article-box-gold">
+  <h3>Unser Praxistipp</h3>
+  <p>Stellen Sie vor dem Verkauf eine Heizungsmappe zusammen: Baujahr und Wartungsprotokolle der Heizung, letzte Schornsteinfegerbescheinigung, Energieausweis, Angaben zur Dämmung von Dach und Leitungen. Mit diesen Unterlagen beantworten Sie die wichtigsten Käuferfragen schon im Exposé und verhindern, dass Unsicherheit zu einem Preisabschlag wird.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Muss der Käufer die alte Gasheizung austauschen?</h3>
+<p>Nein, die Austauschpflicht für alte Kessel ist entfallen. Die Heizung darf weiterlaufen und repariert werden.</p>
+<h3>Welche Pflichten hat der Käufer eines Hauses?</h3>
+<p>Oberste Geschossdecke und zugängliche Leitungen in unbeheizten Räumen innerhalb von zwei Jahren dämmen, falls noch nicht geschehen.</p>
+<h3>Wann muss der Energieausweis vorliegen?</h3>
+<p>Spätestens bei der Besichtigung; ab 2027 gelten neue Vorgaben.</p>
+
+<p>Sie überlegen, Ihre Immobilie in Mainz oder Umgebung zu verkaufen? Wir ordnen Heizung und Sanierungsbedarf realistisch ein. <a href="../kontakt.html">Sprechen Sie uns an</a> oder lesen Sie mehr zu <a href="../leistungen/immobilienverkauf.html">Immobilienverkauf</a> und <a href="../leistungen/immobilienbewertung.html">Immobilienbewertung</a>. Passend dazu: <a href="immobilie-verkaufen-mainz.html">Immobilie verkaufen in Mainz – Ablauf und Preisfehler</a>.</p>
+
+<div class="article-sources">
+  <h3>Quellen</h3>
+  <ul>
+    <li><a href="https://www.gmodg.bund.de/GModG/DE/Home/startseite/GModG_News/GModG_News-node.html" target="_blank" rel="noopener">GModG-Infoportal der Bundesregierung</a>, abgerufen 28.09.2026</li>
+    <li><a href="https://www.bundesregierung.de/breg-de/aktuelles/neues-gebaeudemodernisierungsgesetz-2430284" target="_blank" rel="noopener">Bundesregierung: Neues Gebäudemodernisierungsgesetz in Kraft getreten</a>, abgerufen 28.09.2026</li>
+    <li><a href="https://www.haufe.de/wissen/immobilien/gebaeudemodernisierungsgesetz" target="_blank" rel="noopener">Haufe: GModG statt GEG – das neue Heizungsgesetz 2026</a>, abgerufen 28.09.2026</li>
+  </ul>
+  <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 28. September 2026.</p>
+</div>
+'''),
+    dict(slug="hausgeld-wirtschaftsplan-weg", tag="WEG", date="24. August 2026", read="4 Min.",
+         cats=["weg", "kapitalanleger"],
+         title="Hausgeld und Wirtschaftsplan: Warum Ihre WEG großzügig kalkulieren darf",
+         seo_title="Hausgeld & Wirtschaftsplan: großzügig planen",
+         teaser="Der BGH gibt Eigentümergemeinschaften bei Hausgeldvorschüssen weiten Spielraum. Warum ein realistischer Wirtschaftsplan Sonderumlagen verhindert und worauf Eigentümer in Mainz achten sollten.",
+         related_service=("WEG-Verwaltung", "leistungen/weg-verwaltung.html", "Wir kalkulieren Wirtschaftspläne realistisch statt beschlussfreundlich, damit Ihre Gemeinschaft jederzeit zahlungsfähig ist."),
+         faq=[
+            ("Kann man den Wirtschaftsplan anfechten, wenn das Hausgeld zu hoch ist?",
+             "Nur in klaren Fällen. Nach dem BGH (Urteil vom 26.9.2025, V ZR 108/24) haben Eigentümer bei Positionen und Höhe der Vorschüsse ein weites Ermessen. Anfechtbar ist der Beschluss nur, wenn schon bei der Beschlussfassung offensichtlich war, dass die Vorschüsse erheblich zu hoch oder zu niedrig sind."),
+            ("Was passiert mit zu viel gezahltem Hausgeld?",
+             "Es geht nicht verloren. Über die Jahresabrechnung wird abgerechnet; ein Überschuss wird verrechnet oder ausgezahlt, je nach Beschluss der Gemeinschaft."),
+            ("Muss es für die Erhaltungsrücklage einen konkreten Reparaturbedarf geben?",
+             "Nein. Die Gemeinschaft muss eine angemessene Rücklage ansammeln (§ 19 Abs. 2 Nr. 4 WEG), auch ohne konkret anstehende Maßnahme."),
+         ],
+         html='''
+<p>Wenn der Wirtschaftsplan auf der Eigentümerversammlung vorgestellt wird, fällt oft der Satz: „Das ist doch viel zu hoch angesetzt.“ Doch ein knapp gerechnetes Hausgeld ist kein Erfolg, sondern ein Risiko. Der Bundesgerichtshof hat klargestellt, dass Gemeinschaften bei der Kalkulation weiten Spielraum haben (Urteil vom 26.9.2025, V ZR 108/24). Anfang August 2026 hat der Infodienst Recht und Steuern der LBS erneut auf diese Entscheidung hingewiesen, zu Recht, denn sie betrifft jede WEG.</p>
+
+<h2>Was der BGH entschieden hat</h2>
+<p>Ein Eigentümer hatte die Hausgeldvorschüsse angefochten und vier Positionen als überhöht gerügt, darunter 12.000 Euro für Rechtsberatung und 20.000 Euro Zuführung zur Erhaltungsrücklage. Der BGH wies die Klage ab. Die Eigentümer haben bei der Frage, welche Kosten sie einstellen und in welcher Höhe, ein weites Ermessen. Anfechtbar ist ein Vorschussbeschluss nur, wenn schon bei der Beschlussfassung klar erkennbar war, dass die Vorschüsse erheblich zu hoch sind oder deutlich hinter dem Bedarf zurückbleiben.</p>
+<p>Besonders wichtig: Für die Erhaltungsrücklage braucht es keinen konkreten Reparaturbedarf. Das Gesetz verlangt eine angemessene Rücklage (§ 19 Abs. 2 Nr. 4 WEG), und über deren Höhe entscheidet die Gemeinschaft ebenfalls mit weitem Ermessen.</p>
+
+<h2>Warum zu knappes Hausgeld teuer wird</h2>
+<p>Der Wirtschaftsplan ist eine Prognose: Er soll die zu erwartenden Ausgaben des Jahres decken und Nachforderungen am Jahresende vermeiden. Wird zu knapp kalkuliert, fehlt der Gemeinschaft im Laufe des Jahres Geld. Rechnungen bleiben liegen, Handwerker warten, und am Ende kommt die Sonderumlage, oft dann, wenn sie am wenigsten passt. Zu viel gezahltes Hausgeld dagegen geht nicht verloren, sondern wird über die Jahresabrechnung ausgeglichen.</p>
+
+<h2>Was bedeutet das für Sie als Eigentümer?</h2>
+<p>Für Selbstnutzer heißt das: Ein höherer Vorschuss ist kein Zeichen schlechter Verwaltung, sondern meist von Vorsicht. Für Kapitalanleger ist es wichtig, das Hausgeld richtig einzuordnen: Nur der umlagefähige Teil kann über die Nebenkosten an Mieter weitergegeben werden, die Zuführung zur Erhaltungsrücklage nicht. Fragen Sie bei der Versammlung gezielt nach, welche Positionen geschätzt sind und warum.</p>
+
+<div class="article-box">
+  <h3>Das Wichtigste in Kürze</h3>
+  <ul>
+    <li>BGH (V ZR 108/24): weites Ermessen bei Positionen und Höhe der Hausgeldvorschüsse.</li>
+    <li>Anfechtbar nur, wenn die Fehlkalkulation bei Beschlussfassung offensichtlich war.</li>
+    <li>Erhaltungsrücklage: angemessene Zuführung auch ohne konkreten Reparaturbedarf.</li>
+    <li>Zu knapp kalkuliert führt oft zur Sonderumlage; Überschüsse werden abgerechnet.</li>
+  </ul>
+</div>
+
+<div class="article-box article-box-gold">
+  <h3>Unser Praxistipp</h3>
+  <p>Achten Sie darauf, dass der Wirtschaftsplan auf einer tagesaktuellen Buchhaltung und einem Instandhaltungsplan aus der Objektbegehung beruht. Dann lässt sich jede Position begründen, die Versammlung entscheidet schneller, und Anfechtungen haben kaum Angriffsfläche.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Kann man den Wirtschaftsplan anfechten, wenn das Hausgeld zu hoch ist?</h3>
+<p>Nur, wenn die Überhöhung bei der Beschlussfassung offensichtlich war. Ansonsten haben die Eigentümer weites Ermessen.</p>
+<h3>Was passiert mit zu viel gezahltem Hausgeld?</h3>
+<p>Es wird über die Jahresabrechnung verrechnet oder ausgezahlt.</p>
+<h3>Braucht die Erhaltungsrücklage einen konkreten Anlass?</h3>
+<p>Nein, eine angemessene Rücklage ist gesetzlich vorgesehen.</p>
+
+<p>Sie wünschen sich für Ihre WEG in Mainz und Umgebung Wirtschaftspläne, die realistisch statt beschlussfreundlich gerechnet sind? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> oder lesen Sie: <a href="sondereigentumsverwaltung-kapitalanleger.html">Warum Kapitalanleger WEG- und SE-Verwaltung brauchen</a>.</p>
+
+<div class="article-sources">
+  <h3>Quellen</h3>
+  <ul>
+    <li><a href="https://www.haufe.de/immobilien/verwaltung/bgh-bei-hausgeldvorschuessen-haben-eigentuemer-viel-spielraum_258_663888.html" target="_blank" rel="noopener">Haufe: BGH – Bei Hausgeldvorschüssen haben Eigentümer viel Spielraum (zu BGH, Urteil vom 26.9.2025, V ZR 108/24)</a>, abgerufen 24.08.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/woeigg/__28.html" target="_blank" rel="noopener">§ 28 WEG (Wirtschaftsplan, Jahresabrechnung)</a>, abgerufen 24.08.2026</li>
+    <li><a href="https://www.gesetze-im-internet.de/woeigg/__19.html" target="_blank" rel="noopener">§ 19 WEG (Ordnungsmäßige Verwaltung, Erhaltungsrücklage)</a>, abgerufen 24.08.2026</li>
+  </ul>
+  <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 24. August 2026.</p>
+</div>
+'''),
+    dict(slug="gebaeudemodernisierungsgesetz-vermieter-weg", tag="Energie & Gebäude", date="30. Juli 2026", read="5 Min.",
+         cats=["mietverwaltung", "weg"],
+         title="Neues Heizungsgesetz in Kraft: Was das Gebäudemodernisierungsgesetz für Vermieter und WEGs bedeutet",
+         seo_title="Gebäudemodernisierungsgesetz: Was gilt jetzt?",
+         teaser="Seit 29. Juli 2026 gilt das Gebäudemodernisierungsgesetz: keine 65-%-Pflicht mehr, dafür Bio-Treppe und neue Kostenteilung. Was Vermieter und WEGs in Mainz jetzt wissen müssen.",
+         related_service=("WEG-Verwaltung", "leistungen/weg-verwaltung.html", "Wir bereiten Heizungsentscheidungen für Ihre Gemeinschaft mit Kosten, Fristen und Alternativen beschlussreif auf."),
+         faq=[
+            ("Gilt die 65-Prozent-Regel für neue Heizungen noch?",
+             "Nein. Mit dem Gebäudemodernisierungsgesetz, das am 29. Juli 2026 in Kraft getreten ist, wurde die Pflicht gestrichen, beim Heizungstausch mindestens 65 Prozent erneuerbare Energien zu nutzen."),
+            ("Was ist die Bio-Treppe?",
+             "Neu eingebaute Gas- und Ölheizungen müssen schrittweise steigende Anteile biogener Brennstoffe oder Wasserstoff nutzen: mindestens 10 Prozent ab 2029, 15 Prozent ab 2030, 30 Prozent ab 2035 und 60 Prozent ab 2040 (§ 43 GModG)."),
+            ("Muss eine funktionierende alte Heizung ausgetauscht werden?",
+             "Nein. Bestehende Heizungen dürfen weiterbetrieben und repariert werden; die frühere Austauschpflicht für alte Kessel ist entfallen."),
+         ],
+         html='''
+<p>Nach langer Debatte ist es entschieden: Bundestag und Bundesrat haben am 10. Juli 2026 das Gebäudemodernisierungsgesetz (GModG) verabschiedet, das das bisherige Gebäudeenergiegesetz ablöst. Am 28. Juli wurde es verkündet, seit dem 29. Juli 2026 gelten die neuen Heizungsregeln. Für Vermieter und Eigentümergemeinschaften ändert sich damit die Grundlage für jede Heizungsentscheidung.</p>
+
+<h2>Was ist neu?</h2>
+<p>Die bekannteste Regel des alten „Heizungsgesetzes“ ist gestrichen: Neue Heizungen müssen nicht mehr zu mindestens 65 Prozent mit erneuerbaren Energien betrieben werden. Auch die Beratungspflicht vor dem Einbau einer fossilen Heizung und die Austauschpflicht für alte Heizkessel sind entfallen. Eigentümer können die Heiztechnik wieder weitgehend frei wählen, auch eine neue Gas- oder Ölheizung ist zulässig.</p>
+<p>Dafür gibt es eine neue Pflicht für fossile Neuanlagen, die sogenannte Bio-Treppe (§ 43 GModG). Wer ab dem 29. Juli 2026 eine Gas- oder Ölheizung einbaut, muss steigende Anteile biogener Brennstoffe oder Wasserstoff nutzen: mindestens 10 Prozent ab 2029, 15 Prozent ab 2030, 30 Prozent ab 2035 und 60 Prozent ab 2040. Außerdem soll die Bundesregierung bis 1. Dezember 2026 ein Gesetz zu einer Grüngasquote für Gas- und Heizöllieferanten vorlegen.</p>
+
+<h2>Was bedeutet das für Vermieter?</h2>
+<p>Für Vermieter ist vor allem die neue Kostenteilung wichtig. Wer nach dem 29. Juli 2026 eine Gas- oder Ölheizung einbaut, soll ab 2028 die CO2-Kosten und die Gasnetzentgelte hälftig mit seinen Mietern teilen, unabhängig vom energetischen Zustand des Gebäudes. Ab 2029 kommt die Hälfte der Mehrkosten für den Bio-Anteil hinzu. Diese Bestandteile müssen in der Heizkostenabrechnung nachvollziehbar ausgewiesen werden. Eine neue fossile Heizung ist also kurzfristig günstiger in der Anschaffung, langfristig aber mit höheren laufenden Kosten für den Vermieter verbunden. Für bestehende Heizungen bleibt es bei der bisherigen Aufteilung nach dem Stufenmodell.</p>
+
+<h2>Was bedeutet das für Eigentümergemeinschaften?</h2>
+<p>In einer WEG entscheidet die Gemeinschaft über die zentrale Heizung. Der Wegfall der 65-Prozent-Pflicht nimmt Zeitdruck aus vielen Versammlungen. Trotzdem lohnt es sich, Heizungsentscheidungen nicht nur nach dem Anschaffungspreis zu treffen: Bio-Treppe, steigende CO2-Preise und eine mögliche Grüngasquote wirken über die gesamte Laufzeit einer Heizung von 20 Jahren und mehr. Sinnvoll ist ein Vergleich der Gesamtkosten verschiedener Varianten, bevor die Gemeinschaft beschließt.</p>
+
+<div class="article-box">
+  <h3>Das Wichtigste in Kürze</h3>
+  <ul>
+    <li>Seit 29.07.2026 gilt das GModG; die 65-%-Pflicht ist gestrichen.</li>
+    <li>Bestehende Heizungen dürfen weiterlaufen, keine Austauschpflicht mehr.</li>
+    <li>Neue Gas-/Ölheizungen: Bio-Treppe von 10 % (2029) bis 60 % (2040).</li>
+    <li>Vermieter tragen bei neuen fossilen Heizungen ab 2028 die Hälfte von CO2-Kosten und Netzentgelten.</li>
+  </ul>
+</div>
+
+<div class="article-box article-box-gold">
+  <h3>Unser Praxistipp</h3>
+  <p>Steht in Ihrem Haus oder Ihrer WEG in den nächsten Jahren ein Heizungstausch an, lassen Sie sich mindestens zwei Varianten mit einer Kostenrechnung über 20 Jahre aufstellen: Anschaffung, Brennstoff inklusive Bio-Anteil, CO2-Kosten, Wartung und, bei Vermietung, Ihr Anteil an der Kostenteilung. Erst dann wird sichtbar, welche Heizung wirklich günstiger ist.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<h3>Gilt die 65-Prozent-Regel noch?</h3>
+<p>Nein, sie wurde mit dem GModG zum 29. Juli 2026 gestrichen.</p>
+<h3>Was ist die Bio-Treppe?</h3>
+<p>Ein steigender Pflichtanteil biogener Brennstoffe für neu eingebaute Gas- und Ölheizungen, von 10 % ab 2029 bis 60 % ab 2040.</p>
+<h3>Muss eine funktionierende alte Heizung raus?</h3>
+<p>Nein, sie darf weiterlaufen und repariert werden.</p>
+
+<p>Sie möchten, dass Ihre WEG oder Ihr Mehrfamilienhaus in Mainz und Umgebung bei Heizungsfragen gut beraten entscheidet? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> und zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a>.</p>
+
+<div class="article-sources">
+  <h3>Quellen</h3>
+  <ul>
+    <li><a href="https://www.gmodg.bund.de/GModG/DE/Home/startseite/GModG_News/GModG_News-node.html" target="_blank" rel="noopener">GModG-Infoportal der Bundesregierung: Inhalt und Verfahren</a>, abgerufen 30.07.2026</li>
+    <li><a href="https://www.bundesregierung.de/breg-de/aktuelles/neues-gebaeudemodernisierungsgesetz-2430284" target="_blank" rel="noopener">Bundesregierung: Neues Gebäudemodernisierungsgesetz in Kraft getreten (29.07.2026)</a>, abgerufen 30.07.2026</li>
+    <li><a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw28-de-heizungsgesetz-1194534" target="_blank" rel="noopener">Deutscher Bundestag: Bundestag beschließt Heizungsgesetz-Novelle</a>, abgerufen 30.07.2026</li>
+  </ul>
+  <p class="article-disclaimer">Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Stand: 30. Juli 2026.</p>
+</div>
+'''),
     dict(slug="weg-verwaltung-wechseln", tag="WEG", date="15. Juni 2026", read="6 Min.",
+         cats=["weg"],
          title="WEG-Verwaltung wechseln: So gelingt der Verwalterwechsel Schritt für Schritt",
          seo_title="WEG-Verwaltung wechseln: So geht's",
          teaser="Unzufrieden mit der Hausverwaltung? So wechselt Ihre WEG den Verwalter: Fristen, Beschluss, Übergabe, inkl. Checkliste für Mainz & Rhein-Main.",
@@ -2073,6 +2389,7 @@ ARTICLES = [
 <p>Ein Verwalterwechsel ist kein Hexenwerk: Mehrheitsbeschluss, saubere Übergabe, klare Kommunikation. Wichtig ist, dass die neue Verwaltung die Übernahme strukturiert führt, dann merken Eigentümer vom Wechsel vor allem eines: dass es endlich funktioniert.</p>
 '''),
     dict(slug="nebenkostenabrechnung-fehler", tag="Vermietung", date="28. Mai 2026", read="7 Min.",
+         cats=["mietverwaltung", "kapitalanleger"],
          title="Nebenkostenabrechnung: Die 7 häufigsten Fehler, und wie Vermieter sie vermeiden",
          seo_title="Nebenkostenabrechnung: 7 häufige Fehler",
          teaser="Formfehler, verpasste Fristen, falsche Umlageschlüssel: Die 7 häufigsten Fehler in der Nebenkostenabrechnung und wie private Vermieter sie sicher vermeiden.",
@@ -2108,6 +2425,7 @@ ARTICLES = [
 <p>Eine korrekte Nebenkostenabrechnung ist Handwerk: richtige Frist, richtige Kosten, richtiger Schlüssel, richtige Form. Wer mehrere Einheiten verwaltet, unterschätzt den Aufwand schnell, und zahlt Fehler direkt aus eigener Tasche. Eine professionelle Mietverwaltung rechnet fristgerecht, rechtssicher und nachvollziehbar ab.</p>
 '''),
     dict(slug="immobilie-verkaufen-mainz", tag="Verkauf", date="10. Mai 2026", read="6 Min.",
+         cats=["verkauf"],
          title="Immobilie verkaufen in Mainz: Marktlage, Ablauf und die größten Preisfehler",
          seo_title="Immobilie verkaufen in Mainz",
          teaser="Immobilienverkauf in Mainz & Rhein-Main: Wie Sie den richtigen Angebotspreis finden, welche Unterlagen Sie brauchen und welche Fehler Verkäufer Geld kosten.",
@@ -2140,6 +2458,7 @@ ARTICLES = [
 <p>In Mainz zu verkaufen ist keine Kunst: zum besten Preis zu verkaufen schon. Realistische Bewertung, vollständige Unterlagen, geprüfte Käufer: Wer diese drei Punkte ernst nimmt, verkauft schneller und besser. Ein regionaler Partner mit Verwalter-Know-how kennt dabei beide Seiten: das Objekt und den Markt.</p>
 '''),
     dict(slug="hausverwaltung-kosten", tag="Eigentümerwissen", date="20. April 2026", read="5 Min.",
+         cats=["weg", "mietverwaltung"],
          title="Was kostet eine Hausverwaltung? Preise, Modelle und woran Sie Qualität erkennen",
          seo_title="Was kostet eine Hausverwaltung?",
          teaser="Was kostet eine Hausverwaltung pro Wohneinheit? Übliche Preisspannen für Miet-, WEG- und SE-Verwaltung, und warum billig oft teuer wird.",
@@ -2174,6 +2493,7 @@ ARTICLES = [
 <p>Verwaltungskosten sind gut investiert, wenn die Leistung stimmt: fristgerechte Abrechnungen, gepflegte Objekte, schnelle Rückmeldungen. Vergleichen Sie Leistungskataloge statt nur Preise, und lassen Sie sich ein konkretes Angebot für Ihr Objekt machen.</p>
 '''),
     dict(slug="sondereigentumsverwaltung-kapitalanleger", tag="Eigentümerwissen", date="30. März 2026", read="5 Min.",
+         cats=["kapitalanleger", "weg"],
          title="Sondereigentumsverwaltung: Warum Kapitalanleger beides brauchen, WEG und SE",
          seo_title="SE-Verwaltung für Kapitalanleger",
          teaser="WEG-Verwaltung kümmert sich ums Haus, nicht um Ihre Wohnung: Was Sondereigentumsverwaltung leistet, was sie kostet und wann sie sich für Kapitalanleger rechnet.",
@@ -2200,18 +2520,32 @@ ARTICLES = [
 '''),
 ]
 
+BLOG_CATS = [
+    ("mietverwaltung", "Mietverwaltung"),
+    ("weg", "WEG-Verwaltung"),
+    ("kapitalanleger", "Kapitalanleger & SE-Verwaltung"),
+    ("verkauf", "Kauf & Verkauf"),
+]
+BLOG_CAT_LABEL = dict(BLOG_CATS)
+
 def build_blog_index():
     prefix = "../"  # links to root-level pages (used by header/footer/cta banner)
     cards = ""
     for a in ARTICLES:
-        cards += f'''<a href="{a['slug']}.html" class="blog-card">
+        cat_names = " · ".join(BLOG_CAT_LABEL[c] for c in a.get("cats", []))
+        cards += f'''<a href="{a['slug']}.html" class="blog-card" data-cats="{' '.join(a.get('cats', []))}">
   <span class="tag"><img src="{prefix}assets/blog/{a['slug']}.png" alt="{a['title']}" loading="lazy"></span>
   <div>
     <span class="meta">{a['tag']} <span>· {a['date']} · {a['read']} Lesezeit</span></span>
     <h3>{a['title']}</h3>
     <p>{a['teaser']}</p>
+    <span class="blog-card-cats">{cat_names}</span>
   </div>
 </a>'''
+    filter_btns = f'<button type="button" class="blog-filter-btn is-active" data-cat="" aria-pressed="true">Alle Themen <span>{len(ARTICLES)}</span></button>'
+    for key, label in BLOG_CATS:
+        n = sum(1 for a in ARTICLES if key in a.get("cats", []))
+        filter_btns += f'<button type="button" class="blog-filter-btn" data-cat="{key}" aria-pressed="false">{label} <span>{n}</span></button>'
     body = f'''
 <section class="hero hero-page">
   <div class="container hero-inner">
@@ -2221,10 +2555,49 @@ def build_blog_index():
   </div>
 </section>
 <section class="section-cream">
-  <div class="container">
-    <div class="blog-grid">{cards}</div>
+  <div class="container blog-layout">
+    <div class="blog-grid">{cards}<p class="blog-empty" hidden>Zu diesem Thema gibt es noch keine Beiträge.</p></div>
+    <aside class="blog-sidebar" aria-label="Beiträge nach Kategorie filtern">
+      <div class="blog-filter">
+        <h2 class="blog-filter-title">Kategorien</h2>
+        <p class="blog-filter-sub">Nur Beiträge zu Ihrem Thema anzeigen:</p>
+        <div class="blog-filter-list">{filter_btns}</div>
+      </div>
+      <div class="blog-filter blog-filter-cta">
+        <strong>Frage zu Ihrem Objekt?</strong>
+        <p>Im kostenlosen Erstgespräch klären wir sie konkret.</p>
+        <a href="{prefix}kontakt.html" class="btn btn-navy">Erstgespräch anfragen</a>
+      </div>
+    </aside>
   </div>
 </section>
+<script>
+(function () {{
+  var btns = document.querySelectorAll('.blog-filter-btn');
+  var cards = document.querySelectorAll('.blog-card');
+  var empty = document.querySelector('.blog-empty');
+  function apply(cat, push) {{
+    var shown = 0;
+    cards.forEach(function (c) {{
+      var ok = !cat || (' ' + c.getAttribute('data-cats') + ' ').indexOf(' ' + cat + ' ') > -1;
+      c.hidden = !ok; if (ok) shown++;
+    }});
+    btns.forEach(function (b) {{
+      var on = b.getAttribute('data-cat') === cat;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }});
+    if (empty) empty.hidden = shown > 0;
+    if (push) {{
+      var url = new URL(window.location.href);
+      if (cat) url.searchParams.set('kategorie', cat); else url.searchParams.delete('kategorie');
+      history.replaceState(null, '', url);
+    }}
+  }}
+  btns.forEach(function (b) {{ b.addEventListener('click', function () {{ apply(b.getAttribute('data-cat'), true); }}); }});
+  var initial = new URLSearchParams(window.location.search).get('kategorie') || '';
+  if (initial && document.querySelector('.blog-filter-btn[data-cat="' + initial + '"]')) apply(initial, false);
+}})();
+</script>
 {cta_banner(prefix, "Lieber direkt fragen statt lange lesen?", "Im kostenlosen Erstgespräch beantworten wir Ihre Fragen konkret für Ihr Objekt: ohne Fachchinesisch und ohne Verpflichtung.")}
 '''
     write("blog/index.html", page(
@@ -2246,7 +2619,10 @@ def parse_german_date(s):
 
 def build_article(a):
     prefix = "../"
-    others = [x for x in ARTICLES if x["slug"] != a["slug"]][:2]
+    same = [x for x in ARTICLES if x["slug"] != a["slug"] and set(x.get("cats", [])) & set(a.get("cats", []))]
+    rest = [x for x in ARTICLES if x["slug"] != a["slug"] and x not in same]
+    others = (same + rest)[:2]
+    cat_links = " ".join(f'<a href="{prefix}blog/index.html?kategorie={c}" class="article-cat">{BLOG_CAT_LABEL[c]}</a>' for c in a.get("cats", []))
     related_html = "".join(f'''<a href="{prefix}blog/{o['slug']}.html"><span class="meta">{o['tag']} · {o['date']}</span><strong>{o['title']}</strong><span class="rd">Artikel lesen &#8594;</span></a>''' for o in others)
     sname, shref, sdesc = a["related_service"]
     body = f'''
@@ -2257,6 +2633,7 @@ def build_article(a):
       <span class="eyebrow">{a['tag']}</span>
       <span style="color:rgba(255,255,255,0.6);font-size:13px;margin-left:10px;">{a['date']} · {a['read']} Lesezeit</span>
     </div>
+    <div class="article-cats">{cat_links}</div>
     <h1 style="font-size:36px;margin-top:14px;">{a['title']}</h1>
   </div>
 </section>
