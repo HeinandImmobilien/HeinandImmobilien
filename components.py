@@ -395,7 +395,7 @@ def head(title, description, prefix, relpath="index.html", noindex=False, extra_
 <meta name="twitter:description" content="{description}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="{prefix}assets/mark-blue.png">
 <link rel="stylesheet" href="{prefix}css/style.css">
 {local_business_jsonld(prefix)}
@@ -583,7 +583,7 @@ def header(prefix, active=""):
     </nav>
     <div class="header-actions">
       <a href="{prefix}schadensmeldung.html" class="btn btn-outline-navy">Schaden melden</a>
-      <a href="https://www.portal24.com/portal/data-source/statistics" class="btn btn-outline-navy btn-icon-only" target="_blank" rel="noopener" aria-label="Kundenportal" title="Zum Kundenportal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONS["user"]}</svg></a>
+      <a href="https://portal.heinand.de/" class="btn btn-outline-navy btn-icon-only" target="_blank" rel="noopener" aria-label="Kundenportal" title="Zum Kundenportal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONS["user"]}</svg></a>
       <a href="{prefix}kontakt.html" class="btn btn-navy">Kostenloses Erstgespräch <span aria-hidden="true">&#8594;</span></a>
       <button type="button" class="menu-toggle" aria-label="Menü öffnen">
         <span></span><span></span><span></span>
@@ -608,7 +608,7 @@ def header(prefix, active=""):
   {navlink("Ratgeber", "blog/index.html", "")}
   {navlink("Kontakt", "kontakt.html", "")}
   <a href="{prefix}schadensmeldung.html">Schaden melden</a>
-  <a href="https://www.portal24.com/portal/data-source/statistics" target="_blank" rel="noopener">Kundenportal</a>
+  <a href="https://portal.heinand.de/" target="_blank" rel="noopener">Kundenportal</a>
   <a href="{prefix}kontakt.html" class="btn btn-primary">Kostenloses Erstgespräch &#8594;</a>
 </div>
 '''

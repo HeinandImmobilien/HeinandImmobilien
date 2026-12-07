@@ -1738,7 +1738,7 @@ def build_impressum():
     <p>Markel Insurance SE<br>Sophienstr. 26<br>80333 München<br>Räumlicher Geltungsbereich: Europäische Union</p>
 
     <h2>Umsatzsteuer-ID</h2>
-    <p>USt-IdNr. gemäß § 27a Umsatzsteuergesetz: DE123456 <span style="color:#8a92a3;">(vorläufig, wird nach Erteilung durch das Finanzamt aktualisiert)</span></p>
+    <p>USt-IdNr. gemäß § 27a Umsatzsteuergesetz: DE368674893</p>
 
     <h2>Verbraucherstreitbeilegung</h2>
     <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
