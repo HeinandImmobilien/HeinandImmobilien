@@ -1,4 +1,61 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/balkonkraftwerk-mieter-bgh-urteil",
+      "destination": "/blog/beitrag/balkonkraftwerk-mieter-bgh-urteil",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gebaeudemodernisierungsgesetz-vermieter-weg",
+      "destination": "/blog/beitrag/gebaeudemodernisierungsgesetz-vermieter-weg",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hausgeld-wirtschaftsplan-weg",
+      "destination": "/blog/beitrag/hausgeld-wirtschaftsplan-weg",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hausverwaltung-kosten",
+      "destination": "/blog/beitrag/hausverwaltung-kosten",
+      "permanent": true
+    },
+    {
+      "source": "/blog/heizkostenverteiler-fernablesbar-2026",
+      "destination": "/blog/beitrag/heizkostenverteiler-fernablesbar-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/immobilie-verkaufen-alte-heizung",
+      "destination": "/blog/beitrag/immobilie-verkaufen-alte-heizung",
+      "permanent": true
+    },
+    {
+      "source": "/blog/immobilie-verkaufen-mainz",
+      "destination": "/blog/beitrag/immobilie-verkaufen-mainz",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mietrecht-reform-indexmiete-2026",
+      "destination": "/blog/beitrag/mietrecht-reform-indexmiete-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nebenkostenabrechnung-fehler",
+      "destination": "/blog/beitrag/nebenkostenabrechnung-fehler",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sondereigentumsverwaltung-kapitalanleger",
+      "destination": "/blog/beitrag/sondereigentumsverwaltung-kapitalanleger",
+      "permanent": true
+    },
+    {
+      "source": "/blog/weg-verwaltung-wechseln",
+      "destination": "/blog/beitrag/weg-verwaltung-wechseln",
+      "permanent": true
+    }
+  ]
 }

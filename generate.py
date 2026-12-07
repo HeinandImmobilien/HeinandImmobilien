@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+import re
 import os
 from components import (
     ROOT, head, header, footer, cta_banner, hero_video_html, icon, feature_icon, contact_icon, path_icon,
@@ -8,7 +9,34 @@ from components import (
     painpoints_section, service_jsonld, article_jsonld, person_jsonld, LISTINGS,
 )
 
+_HREF_RE = re.compile(r'href="([^"]*)"')
+
+def _clean_href(m):
+    """Interne Links ohne .html-Endung ausgeben (Vercel cleanUrls), z. B. kontakt.html -> kontakt,
+    blog/index.html?kategorie=x -> blog?kategorie=x, ../index.html -> ../"""
+    url = m.group(1)
+    if re.match(r'^(https?:|mailto:|tel:|#|//|data:|javascript:)', url):
+        return m.group(0)
+    cut = len(url)
+    for ch in "?#":
+        i = url.find(ch)
+        if i != -1:
+            cut = min(cut, i)
+    path, rest = url[:cut], url[cut:]
+    if not path.endswith(".html"):
+        return m.group(0)
+    path = path[:-5]
+    if path == "index" or path.endswith("/index"):
+        path = path[:-5]
+        if path == "":
+            path = "./"
+        elif not re.fullmatch(r'(\.\./)+', path):
+            path = path.rstrip("/")
+    return f'href="{path}{rest}"'
+
 def write(relpath, content):
+    if relpath.endswith(".html"):
+        content = _HREF_RE.sub(_clean_href, content)
     full = os.path.join(ROOT, relpath)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
@@ -2020,7 +2048,7 @@ ARTICLES = [
 <h3>Was bedeutet fernablesbar?</h3>
 <p>Die Werte können ausgelesen werden, ohne dass jemand die Wohnung betritt. Auch Walk-by- oder Drive-by-Systeme genügen.</p>
 
-<p>Sie suchen eine Verwaltung für Ihre WEG oder Ihr Mehrfamilienhaus in Mainz und Umgebung, die solche Fristen frühzeitig umsetzt? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> und zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a>, oder lesen Sie, welche <a href="nebenkostenabrechnung-fehler.html">Fehler in der Nebenkostenabrechnung</a> Vermieter am häufigsten machen.</p>
+<p>Sie suchen eine Verwaltung für Ihre WEG oder Ihr Mehrfamilienhaus in Mainz und Umgebung, die solche Fristen frühzeitig umsetzt? <a href="../../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> und zur <a href="../../leistungen/mietverwaltung.html">Mietverwaltung</a>, oder lesen Sie, welche <a href="nebenkostenabrechnung-fehler.html">Fehler in der Nebenkostenabrechnung</a> Vermieter am häufigsten machen.</p>
 
 <div class="article-sources">
   <h3>Quellen</h3>
@@ -2084,7 +2112,7 @@ ARTICLES = [
 <h3>Was gilt in einer Eigentümergemeinschaft?</h3>
 <p>Eigentümer haben Anspruch auf Gestattung, über Art und Ort der Montage beschließt die Gemeinschaft.</p>
 
-<p>Sie suchen eine Verwaltung in Mainz und Umgebung, die Anträge wie diese rechtssicher und zügig bearbeitet? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a> und zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a>.</p>
+<p>Sie suchen eine Verwaltung in Mainz und Umgebung, die Anträge wie diese rechtssicher und zügig bearbeitet? <a href="../../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../../leistungen/mietverwaltung.html">Mietverwaltung</a> und zur <a href="../../leistungen/weg-verwaltung.html">WEG-Verwaltung</a>.</p>
 
 <div class="article-sources">
   <h3>Quellen</h3>
@@ -2149,7 +2177,7 @@ ARTICLES = [
 <h3>Gilt in Mainz die Mietpreisbremse?</h3>
 <p>Ja, nach der Landesverordnung Rheinland-Pfalz vom 16. September 2025.</p>
 
-<p>Sie vermieten in Mainz und möchten, dass jemand Gesetzesänderungen für Sie im Blick behält? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/se-verwaltung.html">Sondereigentumsverwaltung</a> und zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a>.</p>
+<p>Sie vermieten in Mainz und möchten, dass jemand Gesetzesänderungen für Sie im Blick behält? <a href="../../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../../leistungen/se-verwaltung.html">Sondereigentumsverwaltung</a> und zur <a href="../../leistungen/mietverwaltung.html">Mietverwaltung</a>.</p>
 
 <div class="article-sources">
   <h3>Quellen</h3>
@@ -2212,7 +2240,7 @@ ARTICLES = [
 <h3>Wann muss der Energieausweis vorliegen?</h3>
 <p>Spätestens bei der Besichtigung; ab 2027 gelten neue Vorgaben.</p>
 
-<p>Sie überlegen, Ihre Immobilie in Mainz oder Umgebung zu verkaufen? Wir ordnen Heizung und Sanierungsbedarf realistisch ein. <a href="../kontakt.html">Sprechen Sie uns an</a> oder lesen Sie mehr zu <a href="../leistungen/immobilienverkauf.html">Immobilienverkauf</a> und <a href="../leistungen/immobilienbewertung.html">Immobilienbewertung</a>. Passend dazu: <a href="immobilie-verkaufen-mainz.html">Immobilie verkaufen in Mainz – Ablauf und Preisfehler</a>.</p>
+<p>Sie überlegen, Ihre Immobilie in Mainz oder Umgebung zu verkaufen? Wir ordnen Heizung und Sanierungsbedarf realistisch ein. <a href="../../kontakt.html">Sprechen Sie uns an</a> oder lesen Sie mehr zu <a href="../../leistungen/immobilienverkauf.html">Immobilienverkauf</a> und <a href="../../leistungen/immobilienbewertung.html">Immobilienbewertung</a>. Passend dazu: <a href="immobilie-verkaufen-mainz.html">Immobilie verkaufen in Mainz – Ablauf und Preisfehler</a>.</p>
 
 <div class="article-sources">
   <h3>Quellen</h3>
@@ -2274,7 +2302,7 @@ ARTICLES = [
 <h3>Braucht die Erhaltungsrücklage einen konkreten Anlass?</h3>
 <p>Nein, eine angemessene Rücklage ist gesetzlich vorgesehen.</p>
 
-<p>Sie wünschen sich für Ihre WEG in Mainz und Umgebung Wirtschaftspläne, die realistisch statt beschlussfreundlich gerechnet sind? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> oder lesen Sie: <a href="sondereigentumsverwaltung-kapitalanleger.html">Warum Kapitalanleger WEG- und SE-Verwaltung brauchen</a>.</p>
+<p>Sie wünschen sich für Ihre WEG in Mainz und Umgebung Wirtschaftspläne, die realistisch statt beschlussfreundlich gerechnet sind? <a href="../../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> oder lesen Sie: <a href="sondereigentumsverwaltung-kapitalanleger.html">Warum Kapitalanleger WEG- und SE-Verwaltung brauchen</a>.</p>
 
 <div class="article-sources">
   <h3>Quellen</h3>
@@ -2336,7 +2364,7 @@ ARTICLES = [
 <h3>Muss eine funktionierende alte Heizung raus?</h3>
 <p>Nein, sie darf weiterlaufen und repariert werden.</p>
 
-<p>Sie möchten, dass Ihre WEG oder Ihr Mehrfamilienhaus in Mainz und Umgebung bei Heizungsfragen gut beraten entscheidet? <a href="../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> und zur <a href="../leistungen/mietverwaltung.html">Mietverwaltung</a>.</p>
+<p>Sie möchten, dass Ihre WEG oder Ihr Mehrfamilienhaus in Mainz und Umgebung bei Heizungsfragen gut beraten entscheidet? <a href="../../kontakt.html">Sprechen Sie uns an</a>. Mehr zur <a href="../../leistungen/weg-verwaltung.html">WEG-Verwaltung</a> und zur <a href="../../leistungen/mietverwaltung.html">Mietverwaltung</a>.</p>
 
 <div class="article-sources">
   <h3>Quellen</h3>
@@ -2533,7 +2561,7 @@ def build_blog_index():
     cards = ""
     for a in ARTICLES:
         cat_names = " · ".join(BLOG_CAT_LABEL[c] for c in a.get("cats", []))
-        cards += f'''<a href="{prefix}blog/{a['slug']}.html" class="blog-card" data-cats="{' '.join(a.get('cats', []))}">
+        cards += f'''<a href="{prefix}blog/beitrag/{a['slug']}.html" class="blog-card" data-cats="{' '.join(a.get('cats', []))}">
   <span class="tag"><img src="{prefix}assets/blog/{a['slug']}.png" alt="{a['title']}" loading="lazy"></span>
   <div>
     <span class="meta">{a['tag']} <span>· {a['date']} · {a['read']} Lesezeit</span></span>
@@ -2618,12 +2646,12 @@ def parse_german_date(s):
     return f"{year}-{GERMAN_MONTHS.get(month_name, '01')}-{int(day):02d}"
 
 def build_article(a):
-    prefix = "../"
+    prefix = "../../"
     same = [x for x in ARTICLES if x["slug"] != a["slug"] and set(x.get("cats", [])) & set(a.get("cats", []))]
     rest = [x for x in ARTICLES if x["slug"] != a["slug"] and x not in same]
     others = (same + rest)[:2]
     cat_links = " ".join(f'<a href="{prefix}blog/index.html?kategorie={c}" class="article-cat">{BLOG_CAT_LABEL[c]}</a>' for c in a.get("cats", []))
-    related_html = "".join(f'''<a href="{prefix}blog/{o['slug']}.html"><span class="meta">{o['tag']} · {o['date']}</span><strong>{o['title']}</strong><span class="rd">Artikel lesen &#8594;</span></a>''' for o in others)
+    related_html = "".join(f'''<a href="{prefix}blog/beitrag/{o['slug']}.html"><span class="meta">{o['tag']} · {o['date']}</span><strong>{o['title']}</strong><span class="rd">Artikel lesen &#8594;</span></a>''' for o in others)
     sname, shref, sdesc = a["related_service"]
     body = f'''
 <section class="hero hero-page" style="padding-bottom:56px;">
@@ -2654,13 +2682,13 @@ def build_article(a):
 </section>
 {cta_banner(prefix)}
 '''
-    article_url = DOMAIN + canonical_path(f"blog/{a['slug']}.html")
+    article_url = DOMAIN + canonical_path(f"blog/beitrag/{a['slug']}.html")
     article_image = f"{DOMAIN}/assets/blog/{a['slug']}.png"
     date_iso = parse_german_date(a["date"])
-    write(f"blog/{a['slug']}.html", page(
+    write(f"blog/beitrag/{a['slug']}.html", page(
         f"{a.get('seo_title', a['title'])} | HEINAND Immobilien",
         a['teaser'],
-        prefix, "blog", body, relpath=f"blog/{a['slug']}.html",
+        prefix, "blog", body, relpath=f"blog/beitrag/{a['slug']}.html",
         extra_css=article_jsonld(a["title"], a["teaser"], date_iso, article_url, article_image) + ("\n" + faq_jsonld(a["faq"]) if a.get("faq") else ""),
         og_image=article_image, og_type="article", published_time=date_iso
     ))
@@ -2692,6 +2720,9 @@ def build_sitemap_and_robots():
     urls = []
     for relpath in html_files:
         if relpath in noindex_files:
+            continue
+        # Beiträge liegen seit 07.12.2026 unter blog/beitrag/; alte blog/<slug>.html sind Altlasten (Weiterleitung in vercel.json)
+        if relpath.startswith("blog/") and relpath.count("/") == 1 and relpath != "blog/index.html":
             continue
         priority = "1.0" if relpath == "index.html" else ("0.8" if relpath.count("/") == 0 else "0.6")
         urls.append(

@@ -356,7 +356,7 @@ def breadcrumb_jsonld(relpath, title):
     parts = relpath.split("/")
     items = [{"@type": "ListItem", "position": 1, "name": "Start", "item": DOMAIN + "/"}]
     pos = 2
-    if len(parts) == 2:
+    if len(parts) >= 2:
         folder = parts[0]
         folder_label = BREADCRUMB_FOLDER_LABELS.get(folder, folder.capitalize())
         folder_url = DOMAIN + ("/region" if folder == "standorte" else f"/{folder}")
