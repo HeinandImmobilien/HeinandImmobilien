@@ -409,8 +409,8 @@ function initLocationSearch() {
         resultBox.innerHTML = `<strong>&#10003; Ja, wir sind in ${loc.name} tätig.</strong>Ca. ${loc.distance} km${zusatz} von unserem Sitz in Mainz entfernt — innerhalb unseres Einsatzgebiets.`;
         resultBox.classList.add('ok', 'visible');
       } else {
-        resultBox.innerHTML = `<strong>&#10007; ${loc.name} liegt leider außerhalb unseres Einsatzgebiets.</strong>Ca. ${loc.distance} km${zusatz} von Mainz entfernt — das ist uns für die von uns angestrebte Servicequalität zu weit. <a href="kontakt.html">Sprechen Sie uns dennoch an</a>, im Einzelfall besprechen wir Alternativen.`;
-        resultBox.classList.add('no', 'visible');
+        resultBox.innerHTML = `<strong>${loc.name} liegt außerhalb unseres Kerngebiets.</strong>Ca. ${loc.distance} km${zusatz} von Mainz entfernt. Stellen Sie trotzdem gerne eine Anfrage: Wir schauen uns jedes Objekt individuell an und sagen Ihnen offen, ob und wie wir Sie betreuen können. <a href="kontakt.html">Jetzt unverbindlich anfragen</a>`;
+        resultBox.classList.add('unknown', 'visible');
       }
     };
 
