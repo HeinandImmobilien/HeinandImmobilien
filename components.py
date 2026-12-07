@@ -644,6 +644,7 @@ def footer(prefix):
           <li>Menimaneweg 4<br>55130 Mainz</li>
           <li><a href="{PHONE_TEL}">{PHONE}</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+          <li><a href="{prefix}kontakt.html" data-open-heini>Frag den Heini (Chat)</a></li>
         </ul>
       </div>
     </div>
@@ -666,6 +667,7 @@ def footer(prefix):
   </div>
 </div>
 <script src="{prefix}js/main.js"></script>
+<script src="{prefix}js/heini.js"></script>
 </body>
 </html>
 '''

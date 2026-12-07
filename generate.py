@@ -1467,6 +1467,10 @@ def build_kontakt():
     <span class="eyebrow">Kontakt</span>
     <h1>Lassen Sie uns über Ihre Immobilie sprechen: kostenlos und unverbindlich.</h1>
     <p class="hero-lead">Schreiben Sie uns eine Nachricht oder buchen Sie direkt einen Termin für Ihr kostenloses Erstgespräch: telefonisch oder per Video.</p>
+    <div class="heini-inline-cta">
+      <p><strong style="color:#fff;">Schnelle Frage vorab?</strong> Heini, unser digitaler Assistent, beantwortet sie sofort und zeigt Ihnen die passende Leistung.</p>
+      <a href="#" class="btn btn-outline" data-open-heini>Frag den Heini <span aria-hidden="true">&#8594;</span></a>
+    </div>
     <div class="topic-switch" role="group" aria-label="Thema wählen">
       <button type="button" class="topic-btn" data-topic="verwaltung">Hausverwaltung</button>
       <button type="button" class="topic-btn" data-topic="verkauf">Verkauf &amp; Bewertung</button>
@@ -1600,6 +1604,10 @@ def build_schadensmeldung():
     <span class="eyebrow">Schadensmeldung</span>
     <h1>Schaden melden: in zwei Minuten erledigt.</h1>
     <p class="hero-lead">Damit wir schnell und richtig reagieren können: Wählen Sie die passende Schadensart, wir stufen die Dringlichkeit automatisch ein, den Rest übernehmen wir.</p>
+    <div class="heini-inline-cta">
+      <p><strong style="color:#fff;">Unsicher, was jetzt zu tun ist?</strong> Heini, unser digitaler Assistent, gibt Ihnen erste Tipps und hilft beim Ausfüllen.</p>
+      <a href="kontakt.html" class="btn btn-primary" data-open-heini data-heini-ask="Ich habe einen Schaden und möchte wissen, was ich jetzt tun soll.">Frag den Heini <span aria-hidden="true">&#8594;</span></a>
+    </div>
   </div>
 </section>
 
@@ -1801,6 +1809,12 @@ def build_datenschutz():
     <p>Zur einheitlichen Darstellung von Schriftarten binden wir Google Fonts ein, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Beim Aufruf unserer Website wird dazu eine Verbindung zu Servern von Google aufgebaut, wodurch Ihre IP-Adresse an Google übertragen wird. Weitere Informationen finden Sie in der Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
     <p>Rechtsgrundlage ist unser berechtigtes Interesse an einer einheitlichen und performanten Darstellung der Website (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
+    <h2 id="heini">Chat-Assistent „Heini“ (KI)</h2>
+    <p>Auf unserer Website können Sie freiwillig mit „Heini“ chatten, einem KI-gestützten Assistenten, der Fragen zu unseren Leistungen beantwortet und bei Schadensmeldungen erste Hinweise gibt. Heini ist ausdrücklich als KI gekennzeichnet; seine Antworten sind unverbindlich und können Fehler enthalten.</p>
+    <p>Wenn Sie den Chat nutzen, werden Ihre Chat-Nachrichten samt bisherigem Gesprächsverlauf an unsere Server-Funktion bei Vercel Inc. übermittelt und von dort über das Vercel AI Gateway an den KI-Anbieter Anthropic, PBC (548 Market Street, PMB 90375, San Francisco, CA 94104, USA) weitergeleitet, der die Antwort erzeugt. Technisch bedingt verarbeitet Vercel dabei auch Ihre IP-Adresse (u. a. zur Begrenzung missbräuchlicher Nutzung). Wir selbst speichern die Chat-Inhalte nicht dauerhaft; der Gesprächsverlauf wird nur im Sitzungsspeicher (Session Storage) Ihres Browsers abgelegt und beim Schließen des Tabs gelöscht. Die Anbieter verarbeiten die Inhalte nach ihren jeweiligen Bedingungen für geschäftliche API-Nutzung.</p>
+    <p>Bitte geben Sie im Chat keine sensiblen Daten ein (z. B. Bank- oder Gesundheitsdaten). Für konkrete Anliegen nutzen Sie bitte unsere Formulare oder rufen Sie uns an.</p>
+    <p>Rechtsgrundlage ist unser berechtigtes Interesse an einer schnellen, niedrigschwelligen Beantwortung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO) sowie, soweit Ihre Anfrage auf einen Vertrag gerichtet ist, Art. 6 Abs. 1 lit. b DSGVO. Die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework bzw. hilfsweise auf Grundlage von EU-Standardvertragsklauseln. Die Nutzung des Chats ist freiwillig.</p>
+
     <h2>Cookies und lokale Speicherung</h2>
     <p>Wir verwenden ausschließlich technisch notwendige Cookies bzw. vergleichbare Speichertechnologien (Local Storage), etwa um Ihre Cookie-Entscheidung zu speichern. Ein Tracking zu Werbe- oder Analysezwecken durch Drittanbieter findet auf dieser Website nicht statt. Sollte sich dies zukünftig ändern, passen wir diese Datenschutzerklärung entsprechend an und holen, soweit erforderlich, vorab Ihre Einwilligung ein.</p>
 
@@ -1813,6 +1827,7 @@ def build_datenschutz():
       <li><strong>Cloudflare, Inc.</strong> (USA): Auslieferung der Kartenbibliothek über CDN.</li>
       <li><strong>OpenStreetMap Foundation</strong>: Bereitstellung der Kartenkacheln.</li>
       <li><strong>OpenStreetMap Foundation</strong>: Geokodierung für die Ortssuche (serverseitig angebunden, siehe oben).</li>
+      <li><strong>Anthropic, PBC</strong> (USA): KI-Modell für den Chat-Assistenten „Heini“, angebunden über das Vercel AI Gateway (Vercel Inc.), sofern der Chat genutzt wird.</li>
     </ul>
     <p>Mit als Auftragsverarbeiter tätigen Dienstleistern schließen wir, soweit erforderlich, Verträge zur Auftragsverarbeitung nach Art. 28 DSGVO ab. Eine Weitergabe Ihrer Daten zu Werbezwecken oder ein Verkauf Ihrer Daten an Dritte findet nicht statt.</p>
 
@@ -1827,7 +1842,7 @@ def build_datenschutz():
 
     <h2>Änderungen dieser Datenschutzerklärung</h2>
     <p>Wir passen diese Datenschutzerklärung an, sobald Änderungen an der Website oder den eingesetzten Diensten dies erforderlich machen. Es gilt jeweils die zum Zeitpunkt Ihres Besuchs aktuelle Fassung.</p>
-    <p style="color:#8a92a3;font-size:13px;margin-top:24px;">Stand: 21. Juli 2026</p>
+    <p style="color:#8a92a3;font-size:13px;margin-top:24px;">Stand: 7. Dezember 2026</p>
   </div>
 </section>
 '''
