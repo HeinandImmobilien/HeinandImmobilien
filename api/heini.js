@@ -9,7 +9,11 @@
 // Kein npm-Paket nötig (eingebaute fetch-API). Kein API-Key nötig: Auf Vercel
 // authentifiziert sich die Funktion per OIDC-Token (Header x-vercel-oidc-token).
 // Optional (Vercel → Settings → Environment Variables):
-//   HEINI_MODEL         — Modell-ID, Standard: anthropic/claude-haiku-5.5
+//   HEINI_MODEL         — Modell-ID, die zuerst versucht wird
+//
+// Modellwahl: Die Liste MODELS wird der Reihe nach probiert. Im kostenlosen
+// AI-Gateway-Kontingent sind nicht alle Modelle freigegeben (z. B. Claude
+// Haiku nicht); solche Modelle merkt sich die Funktion und überspringt sie.
 //   AI_GATEWAY_API_KEY  — nur falls OIDC nicht verfügbar ist
 //
 // Schutz vor Missbrauch / Kosten: Herkunftsprüfung (nur heinand.de),
@@ -18,9 +22,13 @@
 
 const GATEWAY_URL = 'https://ai-gateway.vercel.sh/v1/chat/completions';
 const MODELS = [
-  process.env.HEINI_MODEL || 'anthropic/claude-haiku-5.5',
-  'anthropic/claude-haiku-4.5',
-];
+  process.env.HEINI_MODEL,
+  'anthropic/claude-haiku-5.5',
+  'google/gemini-3.5-flash-lite',
+  'google/gemini-3.1-flash-lite',
+  'google/gemini-2.5-flash-lite',
+].filter(Boolean);
+const unavailable = new Set(); // Modelle, die das Konto (noch) nicht nutzen darf
 
 const MAX_MESSAGES = 16;          // Gesprächsverlauf, der mitgeschickt wird
 const MAX_CHARS_PER_MESSAGE = 1000;
@@ -127,7 +135,7 @@ async function askGateway(token, model, messages) {
     },
     body: JSON.stringify({
       model,
-      max_tokens: 450,
+      max_tokens: 1000,
       temperature: 0.3,
       messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...messages],
     }),
@@ -186,7 +194,8 @@ module.exports = async (req, res) => {
   }
 
   let lastErr = null;
-  for (const model of MODELS) {
+  const candidates = MODELS.filter((m) => !unavailable.has(m));
+  for (const model of candidates.length ? candidates : MODELS) {
     try {
       const reply = await askGateway(token, model, messages);
       res.status(200).json({ reply });
@@ -194,9 +203,10 @@ module.exports = async (req, res) => {
     } catch (e) {
       lastErr = e;
       console.error(`heini: Modell ${model} fehlgeschlagen:`, e.status || '', e.message);
+      if (/free tier|do not have access/i.test(e.message || '')) unavailable.add(model);
       // Bei Auth-/Guthabenfehlern bringt ein anderes Modell meist nichts – trotzdem
       // einmal probieren, da das Free-Tier nur bestimmte Modelle umfasst.
     }
   }
-  res.status(200).json({ reply: FALLBACK_REPLY, fallback: true, error: lastErr ? String(lastErr.message).slice(0, 200) : undefined });
+  res.status(200).json({ reply: FALLBACK_REPLY, fallback: true });
 };
