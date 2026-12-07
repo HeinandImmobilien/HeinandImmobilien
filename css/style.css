@@ -1614,3 +1614,16 @@ section { padding: 88px 0; }
 }
 @media print { .heini { display: none; } }
 .cookie-banner.open ~ .heini { display: none; }
+
+/* Blog: Info-Boxen, Quellen */
+.article-body h3 { font-size: 19px; margin: 26px 0 8px; color: var(--navy-deep); }
+.article-body a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
+.article-box { margin: 32px 0; padding: 22px 26px; border-radius: var(--radius-md); background: var(--mist); border-left: 4px solid var(--navy); }
+.article-box h3 { margin: 0 0 10px; font-size: 18px; }
+.article-box ul { margin: 0; }
+.article-box p { margin-bottom: 0; }
+.article-box-gold { background: var(--gold-pale); border-left-color: var(--gold); }
+.article-sources { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e3e7ee; }
+.article-sources h3 { font-size: 16px; margin-top: 0; }
+.article-sources li { font-size: 13.5px !important; }
+.article-disclaimer { font-size: 13px !important; color: #8a92a3 !important; margin-top: 14px; }
