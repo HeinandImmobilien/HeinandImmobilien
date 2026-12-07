@@ -263,16 +263,16 @@ SEARCH_LOCATIONS = [
     ("Bad Homburg vor der Höhe", 45, "Taunus"),
     ("Darmstadt", 35, "Rhein-Main"),
     ("Ginsheim-Gustavsburg", 15, "Rhein-Main"),
-    # außerhalb des Einsatzgebiets (Beispiele)
-    ("Aschaffenburg", 68, "außerhalb des Einsatzgebiets"),
-    ("Koblenz", 62, "außerhalb des Einsatzgebiets"),
-    ("Mannheim", 58, "außerhalb des Einsatzgebiets"),
-    ("Heidelberg", 62, "außerhalb des Einsatzgebiets"),
-    ("Kaiserslautern", 63, "außerhalb des Einsatzgebiets"),
-    ("Gießen", 68, "außerhalb des Einsatzgebiets"),
-    ("Fulda", 110, "außerhalb des Einsatzgebiets"),
-    ("Karlsruhe", 100, "außerhalb des Einsatzgebiets"),
-    ("Trier", 115, "außerhalb des Einsatzgebiets"),
+    # außerhalb des Kerngebiets (Beispiele)
+    ("Aschaffenburg", 68, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Koblenz", 62, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Mannheim", 58, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Heidelberg", 62, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Kaiserslautern", 63, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Gießen", 68, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Fulda", 110, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Karlsruhe", 100, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
+    ("Trier", 115, "außerhalb des Kerngebiets – Anfrage trotzdem möglich"),
 ]
 
 def location_search_widget():
